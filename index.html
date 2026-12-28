@@ -2055,6 +2055,11 @@ const fmt=n=>n.toLocaleString('vi-VN');
 let store={known:{},best:0};
 try{store=Object.assign(store,JSON.parse(localStorage.getItem('editoB2')||'{}'))}catch(e){}
 const save=()=>{try{localStorage.setItem('editoB2',JSON.stringify(store))}catch(e){}};
+// one reading voice for all the Édito pages: the one chosen on the A2 page, or a later choice made on any of them
+const VKEY='editoVoiceA2';
+function syncVoice(){try{const v=JSON.parse(localStorage.getItem(VKEY)||localStorage.getItem('editoA2')||'null');if(v){store.voice=v.voice||{};store.vg=v.vg||'auto'}}catch(e){}}
+const saveVoice=()=>{save();try{localStorage.setItem(VKEY,JSON.stringify({voice:store.voice||{},vg:store.vg||'auto'}))}catch(e){}};
+syncVoice();addEventListener('storage',e=>{if(e.key===VKEY)voiceUI()});
 
 const LANGS={fr:{tag:'fr-FR',name:'tiếng Pháp'},vi:{tag:'vi-VN',name:'tiếng Việt'}};
 let voices=[];const warned={};
@@ -2070,7 +2075,7 @@ const MALE=/\b(thomas|henri|paul|antoine|jean|guillaume|mathieu|nicolas|r[ée]my
 const FEMALE=/\b(denise|am[ée]lie|audrey|marie|julie|hortense|sylvie|[ée]lo[iï]se|vivienne|c[ée]line|brigitte|charlotte|coralie|jacqueline|jos[ée]phine|yvette|ariane|chantal|l[ée]a|aur[ée]lie|virginie|alice|c[ée]leste|linh|hoaimy|hoai my|mai|lan|female|femme|woman|google)\b/i;
 const vGender=v=>MALE.test(v.name)?'m':FEMALE.test(v.name)?'f':'';
 let mixN=0;
-function pickVoice(l,adv){loadVoice();const L=vList(l),vg=store.vg||'auto';
+function pickVoice(l,adv){loadVoice();syncVoice();const L=vList(l),vg=store.vg||'auto';
   if(vg!=='auto'){const g=vg==='mix'?(adv?(++mixN%2?'f':'m'):(mixN%2?'f':'m')):vg;const G_=L.filter(v=>vGender(v)===g);if(G_.length)return G_[0]}
   const want=(store.voice||{})[l];return L.find(v=>v.name===want)||L[0]||null}
 function voiceUI(){
@@ -4108,8 +4113,8 @@ stage.addEventListener('click',e=>{const s=e.target.closest('[data-say]');if(s){
 tabs.onclick=e=>{const b=e.target.closest('[data-mode]');if(!b)return;state.mode=b.dataset.mode;G={};render()};
 sel.onchange=()=>pickCamp(sel.value);
 [['fr','#vFr','#tFr','Bonjour ! Prêt pour le décollage ?'],['vi','#vVi','#tVi','Xin chào, chúc bạn học tiếng Pháp thật vui.']].forEach(([l,s_,t,demo])=>{
-  $(s_).onchange=()=>{store.voice=Object.assign({},store.voice,{[l]:$(s_).value});store.vg='auto';save();voiceUI();say(demo,l)};$(t).onclick=()=>say(demo,l)});
-$('#vGen').onchange=()=>{store.vg=$('#vGen').value;save();voiceUI();say('Bonjour ! Prêt pour le décollage ?','fr')};
+  $(s_).onchange=()=>{store.voice=Object.assign({},store.voice,{[l]:$(s_).value});store.vg='auto';saveVoice();voiceUI();say(demo,l)};$(t).onclick=()=>say(demo,l)});
+$('#vGen').onchange=()=>{store.vg=$('#vGen').value;saveVoice();voiceUI();say('Bonjour ! Prêt pour le décollage ?','fr')};
 voiceUI();
 $('#restart').onclick=()=>{G={};render()};
 addEventListener('keydown',e=>{
