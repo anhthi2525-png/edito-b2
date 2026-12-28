@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Chuyến bay Édito B2</title>
-<meta name="claude:search" content="Trang ôn từ vựng tiếng Pháp B2 theo giáo trình Édito B2, thiết kế như một chuyến bay vũ trụ: 24 chủ đề của 12 bài là 24 hành tinh từ Trái Đất tới tâm Ngân Hà. Người học chọn hành tinh rồi chơi thẻ ghi nhớ, trắc nghiệm, ghép cặp, gõ từ, đoán le/la, điền vào câu, hội thoại và luyện nói; thuộc 80% một hành tinh thì cắm cờ. Nền trời đêm, French vocabulary flashcards and games.">
+<meta name="claude:search" content="Trang ôn từ vựng tiếng Pháp B2 theo giáo trình Édito B2, thiết kế như một chuyến bay vũ trụ: 24 chủ đề của 12 bài là 24 hành tinh từ Trái Đất tới tâm Ngân Hà. Người học chọn hành tinh rồi chơi thẻ ghi nhớ, trắc nghiệm, ghép cặp, gõ từ, đoán le/la, điền vào câu, hội thoại, luyện nói và 43 bài ngữ pháp có bài tập; thuộc 80% một hành tinh thì cắm cờ. Nền trời đêm, French vocabulary flashcards and games.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -315,6 +315,20 @@ span.wt.wt-x{background:#ffdce4;color:#94254b}
 @media(min-width:900px){.mapwrap{overflow:visible}#space{overflow:visible}.tabs{flex-wrap:wrap;justify-content:center;overflow:visible}}
 .more{display:block;margin:14px auto 0}
 @media(max-width:600px){#mapwrap{scrollbar-width:none}.cnav{width:100%}.cnav .btn{flex:1}.cnav select{width:100%}}
+/* grammar */
+.gl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:10px;margin-top:12px}
+.gc{display:grid;gap:3px;align-content:start;text-align:left;padding:14px 16px;border-radius:14px;border:1px solid var(--line);background:var(--bg);transition:transform .12s,border-color .2s}
+.gc:hover{border-color:var(--blue);transform:translateY(-2px)}.gc.ok{border-color:var(--ok)}
+.gc b{font-weight:600}.gc span{font-size:15px}.gc small{font-size:13px;color:var(--mute);margin-top:4px}.gc.ok small{color:var(--ok);font-weight:600}
+.gk{margin:16px 0 4px}.gth{max-width:70ch}.gth h3{font-size:18px;margin:22px 0 8px}.gth p{margin:10px 0}
+.gtw{overflow-x:auto;margin:12px 0}.gt{border-collapse:collapse;min-width:min(100%,420px)}
+.gt th,.gt td{text-align:left;padding:8px 14px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-size:16px}.gt th{font-size:14px;font-weight:600;color:var(--mute)}
+.gex{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:10px 14px;border-radius:12px;background:var(--bg);margin:8px 0}
+.gex b{display:block;font-weight:600}.gex span{color:var(--mute);font-size:15px}
+.gth .gnote{background:light-dark(#fff3d6,#4a3a14);color:light-dark(#5a3d00,#ffe9b8);border-radius:12px;padding:10px 14px}
+.gvi{color:var(--mute);margin:-6px 0 16px}.gv2{color:var(--mute);font-size:.8em}
+.gzone{display:flex;flex-wrap:wrap;gap:8px;align-items:center;min-height:78px}.gend{font-weight:700;font-size:20px}
+.gfull{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:8px}.gq{justify-content:flex-start}.gor{justify-content:flex-start;margin:0}
 </style>
 </head>
 <body>
@@ -364,7 +378,7 @@ span.wt.wt-x{background:#ffdce4;color:#94254b}
   <p class="vtip" id="vTip"></p></div></details>
   <button class="btn ghost" id="restart">↻ Chơi lại</button></div>
  <section class="stage" id="stage" aria-live="polite"></section>
-<footer class="wrap">Từ vựng lấy từ các trang Vocabulaire trong file Édito B2 của bạn (bài 1–12), nghĩa tiếng Việt dựa trên ghi chú của bạn và có sửa vài chỗ. Một từ được tính là đã thuộc khi bạn bấm "Đã thuộc", đánh dấu ✓ trong danh sách, hoặc trả lời đúng trong phi hành, trắc nghiệm, ghép cặp, gõ từ và le/la. Tiến độ lưu trên trình duyệt này, tách riêng với trang A2. Ảnh minh hoạ lấy từ Wikipedia và Wikimedia Commons (bấm "Nguồn ảnh" trên thẻ để xem tác giả và giấy phép); khi không có ảnh, trang hiện biểu tượng thay thế.</footer>
+<footer class="wrap">Từ vựng lấy từ các trang Vocabulaire trong file Édito B2 của bạn (bài 1–12), nghĩa tiếng Việt dựa trên ghi chú của bạn và có sửa vài chỗ. Phần ngữ pháp theo ghi chú của bạn (bài 1–9 và 11); lời giải thích, ví dụ và bài tập được soạn riêng cho trang này. Một từ được tính là đã thuộc khi bạn bấm "Đã thuộc", đánh dấu ✓ trong danh sách, hoặc trả lời đúng trong phi hành, trắc nghiệm, ghép cặp, gõ từ và le/la. Tiến độ lưu trên trình duyệt này, tách riêng với trang A2. Ảnh minh hoạ lấy từ Wikipedia và Wikimedia Commons (bấm "Nguồn ảnh" trên thẻ để xem tác giả và giấy phép); khi không có ảnh, trang hiện biểu tượng thay thế.</footer>
 
 <script>
 {
@@ -2069,10 +2083,10 @@ function voiceUI(){
 }
 function say(t,l='fr'){try{speechSynthesis.cancel();const v=pickVoice(l,true);
   if(!v&&voices.length){if(!warned[l]){warned[l]=1;toast(`Máy bạn chưa có giọng đọc ${LANGS[l].name}, nên trang không đọc để tránh đọc sai giọng. Bạn có thể cài thêm giọng ${LANGS[l].name} trong phần cài đặt giọng nói của máy.`,7000)}return}
-  const u=new SpeechSynthesisUtterance(t.replace(/\(.*?\)/g,'').replace(/\s*(=|≠|\/)\s*/g,', '));u.lang=v?v.lang:LANGS[l].tag;if(v)u.voice=v;u.rate=l==='fr'?.9:1;speechSynthesis.speak(u)}catch(e){}}
+  const u=new SpeechSynthesisUtterance(t.replace(/\(.*?\)/g,'').replace(/\s*(=|≠|→|\/)\s*/g,', '));u.lang=v?v.lang:LANGS[l].tag;if(v)u.voice=v;u.rate=l==='fr'?.9:1;speechSynthesis.speak(u)}catch(e){}}
 const spk=(t,l='fr')=>`<button class="speak" data-say="${esc(t)}" data-lang="${l}" aria-label="Nghe đọc ${LANGS[l].name}">🔊<small>${l.toUpperCase()}</small></button>`;
 
-const MODES=[["climb","🚀 Phi hành"],["flash","Thẻ ghi nhớ"],["quiz","Trắc nghiệm"],["match","Ghép cặp"],["type","Gõ từ"],["gender","Le ou la ?"],["cloze","Điền vào câu"],["text","Hội thoại & đoạn văn"],["speak","🎙 Luyện nói"],["list","Danh sách"]];
+const MODES=[["climb","🚀 Phi hành"],["grammar","📘 Ngữ pháp"],["flash","Thẻ ghi nhớ"],["quiz","Trắc nghiệm"],["match","Ghép cặp"],["type","Gõ từ"],["gender","Le ou la ?"],["cloze","Điền vào câu"],["text","Hội thoại & đoạn văn"],["speak","🎙 Luyện nói"],["list","Danh sách"]];
 let state={mode:'climb',topic:'all',dir:'fv'};
 
 const tabs=$('#tabs');
@@ -2163,7 +2177,7 @@ function learn(x){
   stats();
 }
 function centerCamp(){const w=$('#mapwrap');if(w.scrollWidth<=w.clientWidth)return;const cur=state.topic==='all'?SUMMIT:CAMPS[+state.topic];w.scrollLeft=cur.x/1000*w.scrollWidth-w.clientWidth/2}
-function pickCamp(v){state.topic=v;G={};render();centerCamp()}
+function pickCamp(v){state.topic=v;if(v!=='all')gSetUnit(v);G={};render();centerCamp()}
 $('#camps').onclick=e=>{const g=e.target.closest('[data-c]');if(g)pickCamp(g.dataset.c)};
 $('#camps').onkeydown=e=>{const g=e.target.closest('[data-c]');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();pickCamp(g.dataset.c)}};
 $('#prevC').onclick=()=>pickCamp(state.topic==='all'?String(TOPICS.length-1):String(Math.max(0,+state.topic-1)));
@@ -2175,7 +2189,7 @@ let G={};
 function render(){
   tabs.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',b.dataset.mode===state.mode));
   sel.value=state.topic; stats();
-  ({climb,flash,quiz,match,type:typing,gender,cloze,text,speak,list})[state.mode]();
+  ({climb,grammar,flash,quiz,match,type:typing,gender,cloze,text,speak,list})[state.mode]();
   try{window.claude?.hot?.snapshot(()=>state)}catch(e){}
 }
 
@@ -2739,6 +2753,1356 @@ function list(){
   $('#lst').onclick=e=>{const t=e.target.closest('.tick');if(!t)return;const id=t.dataset.id;if(store.known[id])delete store.known[id];else store.known[id]=1;save();t.parentElement.classList.toggle('known');stats()};
 }
 
+/* ---------- Grammar ----------
+   Bài học: # tiêu đề · || hàng đầu bảng · | hàng bảng · > câu Pháp = nghĩa · ! lưu ý
+   Bài tập: câu có ___ = nghĩa | đáp án;sai;sai;sai | giải thích   (>đáp án: gõ từ)
+            ~câu cần sắp xếp = nghĩa | thứ tự khác cũng đúng */
+const GRAM_SRC = [
+[1,'avis','Demander et donner son avis','Hỏi ý kiến và đưa ra ý kiến',`
+# Hỏi ý kiến người khác
+|| Mẫu câu | Nghĩa
+| Quel est votre avis ? / Qu'en pensez-vous ? | Ý kiến của bạn là gì? / Bạn nghĩ gì về điều đó?
+| Pouvez-vous me donner votre point de vue ? | Bạn cho tôi biết quan điểm được không?
+| Vous croyez que ça en vaut la peine ? | Bạn có nghĩ là đáng làm không?
+| Qu'est-ce que tu dis de ça ? | Bạn thấy chuyện này thế nào? (thân mật)
+# Đưa ra ý kiến
+|| Mẫu câu | Sắc thái
+| D'après moi, selon moi, à mes yeux, de mon point de vue | Theo tôi
+| Quant à moi, en ce qui me concerne | Còn về phần tôi (so với người khác)
+| À ma connaissance | Theo như tôi biết
+| Sauf erreur de ma part | Nếu tôi không nhầm
+| À la réflexion | Sau khi nghĩ kỹ lại (thường là đổi ý)
+> Selon moi, les transports publics devraient être gratuits. = Theo tôi, phương tiện công cộng nên miễn phí.
+> Il me semble que tu as oublié tes clés. = Tôi thấy hình như bạn quên chìa khoá.
+! **Il me semble que** + indicatif (tôi nghĩ là). **Ça ne m'étonnerait pas que** + subjonctif (tôi sẽ không ngạc nhiên nếu).
+! Nói **selon moi**, **d'après moi**, không nói "selon mon avis". Với avis thì dùng **à mon avis**.
+`,`
+Tu as vu le nouveau projet ? Qu'___ penses-tu ? = Bạn xem dự án mới chưa? Bạn nghĩ gì về nó? | en;y;le;de | penser quelque chose de… nên thay bằng en.
+Quel est votre ___ sur cette réforme ? = Ý kiến của ông về cuộc cải cách này là gì? | avis;moi;connaissance;réflexion | quel est votre avis sur…
+___ moi, cette loi est inutile. = Theo tôi, luật này vô ích. | Selon;Quant;Envers;Chez | selon moi là "theo tôi". quant phải đi với à.
+Mes collègues sont contre. Quant ___ moi, je suis pour. = Đồng nghiệp tôi phản đối. Còn tôi thì ủng hộ. | à;de;pour;en | Luôn là quant à.
+À ma ___, le musée est fermé le mardi. = Theo như tôi biết, bảo tàng đóng cửa thứ ba. | connaissance;réflexion;conviction;impression | à ma connaissance: theo như tôi biết.
+Sauf ___ de ma part, nous avons rendez-vous à 15 h. = Nếu tôi không nhầm, ta có hẹn lúc 15 giờ. | erreur;faute;avis;doute | Cụm cố định: sauf erreur de ma part.
+À la ___, je préfère rester ici. = Nghĩ kỹ lại, tôi thích ở lại đây hơn. | réflexion;connaissance;peine;vue | à la réflexion: sau khi suy nghĩ lại.
+Il me semble que tu ___ raison. = Tôi thấy có vẻ bạn đúng. | as;aies;ait;avoir | il me semble que đi với indicatif.
+Ça ne m'étonnerait pas qu'il ___ en retard. = Anh ấy mà trễ thì tôi cũng chẳng ngạc nhiên. | soit;est;sera;serait | ça ne m'étonnerait pas que đi với subjonctif.
+Trois heures de queue ! Vous croyez que ça en ___ la peine ? = Xếp hàng ba tiếng! Bạn nghĩ có đáng không? | vaut;faut;fait;met | valoir la peine: đáng công.
+~En ce qui me concerne, je suis d'accord. = Về phần tôi, tôi đồng ý. | je suis d'accord en ce qui me concerne
+`],
+[1,'certitude','Impression, certitude et doute','Ấn tượng, chắc chắn và nghi ngờ',`
+# Ấn tượng
+| On dirait que… | Trông như là, có vẻ như (+ indicatif)
+| J'ai l'impression que… | Tôi có cảm giác là (+ indicatif)
+| Il semble que / il semblerait que… | Dường như (+ subjonctif)
+| Ça a l'air + adjectif | Trông có vẻ…
+# Chắc chắn
+| Je vous assure. | Tôi cam đoan với bạn.
+| J'ai la conviction que… / Je suis persuadé(e), convaincu(e) que… | Tôi tin chắc rằng
+| J'en mettrais ma main au feu / ma main à couper. | Tôi dám cá chắc 100%.
+# Nghi ngờ
+| Ça dépend. / Pas forcément. | Còn tuỳ. / Không hẳn.
+| J'en doute. / Je n'y crois pas trop. | Tôi nghi lắm. / Tôi không tin lắm.
+| Ça me laisse perplexe. | Chuyện đó làm tôi băn khoăn.
+| Ça me paraît invraisemblable. | Tôi thấy khó tin.
+| Ça m'étonnerait. | Tôi không tin là vậy đâu.
+> J'ai l'impression que le chat a compris. = Tôi có cảm giác con mèo đã hiểu.
+> Il va gagner ? Ça m'étonnerait ! = Anh ấy sẽ thắng á? Tôi không tin đâu!
+! **Ça m'étonnerait** ở conditionnel là nghi ngờ. **Ça m'étonne** ở présent mới là ngạc nhiên về chuyện có thật.
+! douter **de** → j'**en** doute. croire **à** → je n'**y** crois pas.
+`,`
+Il dit qu'il a fini. Moi, j'___ doute. = Anh ấy bảo xong rồi. Tôi thì nghi lắm. | en;y;le;lui | douter de nên thay bằng en.
+Leur promesse ? Je n'___ crois pas trop. = Lời hứa của họ ư? Tôi không tin lắm. | y;en;leur;les | croire à nên thay bằng y.
+Ce gâteau a l'___ délicieux ! = Cái bánh này trông ngon quá! | air;avis;impression;idée | avoir l'air + tính từ: trông có vẻ.
+J'ai l'___ que quelqu'un nous suit. = Tôi có cảm giác ai đó đang theo mình. | impression;air;avis;erreur | avoir l'impression que: có cảm giác là.
+Il semblerait que le magasin ___ fermé. = Dường như cửa hàng đóng cửa. | soit;est;sera;était | il semblerait que đi với subjonctif.
+On ___ qu'il va pleuvoir. = Trông như sắp mưa. | dirait;disait;dit;dise | on dirait que: trông như là.
+Elle est innocente, j'en mettrais ma main au ___ ! = Cô ấy vô tội, tôi dám cá chắc luôn! | feu;couper;doute;sûr | mettre sa main au feu: dám chắc chắn.
+Les riches sont-ils plus heureux ? Pas ___. = Người giàu có hạnh phúc hơn không? Không hẳn. | forcément;aucun;doute;évident | pas forcément: không hẳn vậy.
+Pierre, à l'heure ? Ça ___ : il est toujours en retard ! = Pierre mà đúng giờ á? Khó tin lắm: anh ấy lúc nào cũng trễ! | m'étonnerait;m'assure;me convainc;me persuade | Conditionnel ça m'étonnerait diễn đạt nghi ngờ.
+Je suis ___ que nous réussirons. = Tôi tin chắc chúng ta sẽ thành công. | convaincu;perplexe;étonné;douteux | être convaincu que: tin chắc rằng.
+~Son explication me laisse perplexe. = Lời giải thích của anh ấy làm tôi băn khoăn.
+`],
+[1,'possible','Possibilité et probabilité','Có thể, không thể, có lẽ',`
+|| Mức độ | Mẫu câu
+| Có thể xảy ra | Éventuellement. / Ça se pourrait. / Il se pourrait bien que + subjonctif / Il y a des chances que + subjonctif
+| Làm được | C'est faisable.
+| Khả năng cao | Probablement. / Je risque de + infinitif
+| Khả năng thấp | C'est peu probable. / Il y a peu de chances que + subjonctif
+| Không thể | Impossible. / C'est exclu. / C'est hors de question. / Je n'y crois pas un seul instant.
+| Không đời nào (nói vui) | Quand les poules auront des dents !
+> Il se pourrait bien qu'il neige ce soir. = Rất có thể tối nay tuyết rơi.
+> Avec ces bouchons, on risque de rater le train. = Tắc đường thế này, có nguy cơ mình lỡ tàu.
+# Peut-être đứng đầu câu
+Đầu câu thì nói **peut-être que** + câu thường, hoặc (trang trọng) **peut-être** + đảo ngữ.
+> Peut-être qu'elle est malade. = Có lẽ cô ấy ốm.
+> Peut-être est-elle malade. = Có lẽ cô ấy ốm. (trang trọng)
+! **éventuellement** là "có thể, nếu cần", không phải "eventually" trong tiếng Anh.
+`,`
+Il se pourrait bien que nous ___ en retard. = Rất có thể chúng ta sẽ trễ. | soyons;sommes;serons;serions | il se pourrait que đi với subjonctif.
+Dépêche-toi, tu risques ___ manquer ton avion ! = Nhanh lên, bạn có thể lỡ máy bay đấy! | de;à;que;pour | risquer de + infinitif.
+Il y a peu de ___ qu'il accepte. = Ít có khả năng anh ấy đồng ý. | chances;risque;possible;doutes | il y a peu de chances que: khả năng thấp.
+Te prêter ma voiture ? C'est hors de ___ ! = Cho bạn mượn xe á? Không đời nào! | question;doute;chance;exclu | hors de question: miễn bàn.
+Lui, ranger sa chambre ? Quand les ___ auront des dents ! = Nó mà dọn phòng á? Đợi gà mọc răng đi! | poules;chats;vaches;canards | Thành ngữ cố định, ý là không bao giờ.
+___ qu'il a oublié notre rendez-vous. = Có lẽ anh ấy quên cuộc hẹn. | Peut-être;Probable;Éventuellement;Impossible | peut-être que + câu thường.
+Finir en deux jours ? Oui, c'est ___. = Làm xong trong hai ngày à? Ừ, làm được. | faisable;exclu;impossible;invraisemblable | faisable: khả thi.
+Il y a des chances que le match ___ annulé. = Có khả năng trận đấu bị huỷ. | soit;est;sera;serait | il y a des chances que đi với subjonctif.
+Ce scénario est très improbable : c'est ___ probable. = Kịch bản này rất khó xảy ra. | peu;très;bien;assez | peu probable: ít khả năng.
+Peut-être ___-ils pris le train de nuit. = Có lẽ họ đã đi chuyến tàu đêm. | ont;sont;aient;soient | peut-être đầu câu, văn trang trọng thì đảo ngữ. prendre dùng avoir.
+~Je n'y crois pas un seul instant. = Tôi không tin chuyện đó một giây nào.
+`],
+[1,'accord','Accord et désaccord','Đồng ý, dè dặt và phản đối',`
+|| Thái độ | Mẫu câu
+| Đồng ý hẳn | Bien sûr que oui. / Ça ne fait aucun doute. / Vous avez (bien) raison. / Je vous approuve sans réserve.
+| Đồng ý nhưng dè dặt | Admettons. / Ça se peut. / C'est à voir. / Je n'ai rien contre. / Mouais… / Certes, mais…
+| Không đồng ý | Je ne partage pas votre avis. / Vous avez tort. / J'en doute.
+| Phản đối thẳng, mỉa mai (thân mật) | Tu rigoles ? / Et puis quoi encore ? / Jamais de la vie ! / Bla bla bla.
+> Je suis d'accord avec le fait que la ville est trop bruyante. = Tôi đồng ý với việc thành phố quá ồn.
+> Certes, ce téléphone est cher, mais il est solide. = Đúng là điện thoại này đắt, nhưng nó bền.
+! **avoir raison / avoir tort** dùng avoir, không dùng être: vous avez raison.
+! Nhóm mỉa mai chỉ dùng với bạn bè. Trong bài thi hay công việc, hãy chọn **je ne partage pas votre avis**.
+`,`
+Vous ___ tort, la réunion est demain. = Ông nhầm rồi, cuộc họp là ngày mai. | avez;êtes;faites;mettez | avoir tort: sai, nhầm.
+Je suis désolé, mais je ne ___ pas votre avis. = Xin lỗi, nhưng tôi không cùng ý kiến với ông. | partage;crois;suis;pense | partager l'avis de quelqu'un: cùng ý kiến.
+Je vous approuve ___ réserve. = Tôi hoàn toàn tán thành. | sans;avec;hors;sous | sans réserve: không dè dặt gì, hoàn toàn.
+Il a menti, ça ne fait ___ doute. = Anh ta nói dối, không nghi ngờ gì nữa. | aucun;rien;pas un seul de;jamais | ça ne fait aucun doute.
+Travailler dimanche gratuitement ? Et puis ___ encore ? = Làm chủ nhật không lương á? Còn gì nữa không? | quoi;que;qui;où | Et puis quoi encore ? là phản đối mỉa mai.
+___, il fait froid, mais on peut quand même sortir. = Đúng là trời lạnh, nhưng mình vẫn ra ngoài được. | Certes;Jamais;Pourtant;Donc | certes… mais: công nhận một phần rồi phản bác.
+Un pique-nique ? Pourquoi pas, je n'ai rien ___. = Đi picnic à? Sao không, tôi không phản đối gì. | contre;pour;tort;sans | je n'ai rien contre.
+Je suis d'accord avec le ___ que chacun doit participer. = Tôi đồng ý với việc ai cũng phải tham gia. | fait;point;tort;doute | être d'accord avec le fait que.
+Son plan va marcher ? C'est à ___. = Kế hoạch của anh ấy có được không? Để xem đã. | voir;vu;vois;voyant | c'est à voir: còn phải xem.
+Sauter en parachute ? Jamais de la ___ ! = Nhảy dù á? Không đời nào! | vie;fois;mort;peine | jamais de la vie: không bao giờ.
+~Vous avez tout à fait raison. = Bạn hoàn toàn đúng.
+`],
+[1,'arg-plan','Argumenter : organiser ses idées','Lập luận 1: sắp xếp ý, thêm ý, kết luận',`
+|| Bước | Từ nối
+| Mở đầu | tout d'abord, avant toute chose, premièrement, en premier lieu, pour commencer
+| Thêm ý | de plus, en outre, par ailleurs, ensuite, d'une part… d'autre part
+| Ví dụ | comme on peut le voir, en particulier, tel(le) que
+| Khái quát | en général, d'une façon générale, globalement, en règle générale
+| Tóm tắt | en bref, en résumé, pour résumer, en un mot
+| Kết luận | en conclusion, en définitive, finalement, en fin de compte, pour terminer
+> D'une part, le vélo est écologique ; d'autre part, il est bon pour la santé. = Một mặt, xe đạp thân thiện môi trường; mặt khác, nó tốt cho sức khoẻ.
+> Des villes telles que Lille et Nantes investissent dans le tramway. = Những thành phố như Lille và Nantes đầu tư vào xe điện.
+! **tel que** hợp giống và số với danh từ đứng trước: une ville telle que, des pays tels que, des régions telles que.
+! **de plus** và **en outre** thêm ý cùng chiều. **par ailleurs** thêm một khía cạnh khác.
+`,`
+Tout ___, je voudrais vous remercier d'être venus. = Trước tiên, tôi muốn cảm ơn mọi người đã đến. | d'abord;enfin;de suite;bref | tout d'abord mở đầu bài nói.
+Ce logement est petit. ___, il est très bruyant. = Chỗ ở này nhỏ. Hơn nữa, nó rất ồn. | De plus;En revanche;Donc;Pourtant | Thêm một nhược điểm nữa: de plus.
+D'une part, c'est cher ; d'autre ___, c'est loin. = Một mặt thì đắt, mặt khác thì xa. | part;côté;fois;lieu | d'une part… d'autre part.
+Des sports ___ que la natation et la danse développent l'équilibre. = Những môn như bơi và múa giúp giữ thăng bằng. | tels;telles;tel;telle | sports là giống đực số nhiều nên tels.
+Des matières ___ que la chimie demandent de la précision. = Những môn như hoá học đòi hỏi sự chính xác. | telles;tels;telle;tel | matières là giống cái số nhiều nên telles.
+En ___ générale, les magasins ferment à 19 h. = Thông thường, cửa hàng đóng lúc 19 giờ. | règle;façon;général;bref | en règle générale. Với façon phải là d'une façon générale.
+En ___ lieu, parlons du budget. = Trước hết, ta nói về ngân sách. | premier;première;premièrement;tout | en premier lieu: lieu là giống đực.
+En ___ de compte, nous avons choisi la mer. = Rốt cuộc chúng tôi đã chọn đi biển. | fin;bout;bas;tout | en fin de compte: rốt cuộc.
+Pour ___, je dirai que ce livre mérite d'être lu. = Để kết thúc, tôi xin nói cuốn sách này đáng đọc. | terminer;commencer;en outre;ajouter que | pour terminer dùng ở phần kết.
+Il pleut, il fait froid, le train a du retard. ___, quelle journée ! = Mưa, lạnh, tàu trễ. Tóm lại, ngày gì mà chán! | Bref;Certes;Premièrement;En outre | bref tóm lại những gì vừa kể.
+~Avant toute chose, il faut définir le problème. = Trước hết, cần xác định vấn đề. | il faut définir le problème avant toute chose
+`],
+[1,'arg-logique','Argumenter : relier ses arguments','Lập luận 2: nguyên nhân, kết quả, đối lập',`
+|| Quan hệ | Từ nối
+| Nguyên nhân | car, parce que, puisque, en effet, à cause de + nom
+| Kết quả | donc, ainsi, par conséquent, c'est pourquoi
+| Đối lập | mais, alors que, tandis que, au contraire, en revanche, par contre, à l'inverse
+| Nhượng bộ | pourtant, cependant, néanmoins, toutefois, quand même
+| Công nhận rồi bác lại | certes… mais, bien que + subjonctif, même si + indicatif
+> Elle a refusé le poste ; en effet, le salaire était trop bas. = Cô ấy từ chối công việc; thật vậy, lương quá thấp.
+> Puisque tu connais la route, conduis ! = Vì bạn biết đường rồi, bạn lái đi!
+# Ba từ "vì" khác nhau
+**parce que** trả lời câu hỏi pourquoi. **car** nối hai câu, không đứng đầu câu, hay dùng khi viết. **puisque** nêu lý do người nghe đã biết.
+! **en effet** giải thích hoặc xác nhận điều vừa nói, không phải "in fact" để phản bác. Muốn phản bác thì dùng **en fait**.
+! **en revanche** đối chiếu hai điều. **pourtant** nêu điều trái với mong đợi.
+`,`
+___ tu ne m'aides pas, je le ferai seul. = Vì bạn không giúp, tôi sẽ làm một mình. | Puisque;Car;En effet;Donc | Lý do người nghe đã biết: puisque. car không đứng đầu câu.
+Il est absent, ___ il est malade. = Anh ấy vắng mặt, vì anh ấy ốm. | car;donc;pourtant;ainsi | car nêu nguyên nhân, đứng giữa hai câu.
+Il a beaucoup neigé ; par ___, l'école est fermée. = Tuyết rơi nhiều; do đó trường đóng cửa. | conséquent;contre;ailleurs;effet | par conséquent nêu kết quả.
+J'aime la mer ; ma sœur, en ___, préfère la montagne. = Tôi thích biển; chị tôi thì ngược lại, thích núi. | revanche;effet;outre;bref | en revanche đối chiếu hai người.
+Il a bien dormi, ___ il est encore fatigué. = Anh ấy ngủ ngon, thế mà vẫn mệt. | pourtant;donc;car;ainsi | Trái với điều mong đợi: pourtant.
+Bien que ce ___ difficile, nous continuons. = Dù khó, chúng tôi vẫn tiếp tục. | soit;est;sera;était | bien que đi với subjonctif.
+Même si c'___ difficile, nous continuons. = Dù khó, chúng tôi vẫn tiếp tục. | est;soit;ait;être | même si đi với indicatif.
+Le vol est annulé à ___ du brouillard. = Chuyến bay bị huỷ vì sương mù. | cause;parce que;grâce;suite | à cause de + danh từ.
+Léa parle beaucoup, tandis ___ son frère est timide. = Léa nói nhiều, trong khi em trai thì nhút nhát. | que;de;où;si | tandis que: trong khi.
+Je connais bien ce quartier ; en ___, j'y ai vécu dix ans. = Tôi rành khu này; thật vậy, tôi đã sống ở đó mười năm. | effet;revanche;outre;cas | en effet giải thích điều vừa nói.
+~Je suis fatigué, mais je viendrai quand même. = Tôi mệt, nhưng tôi vẫn sẽ đến.
+`],
+[1,'arg-nuance','Préciser, reformuler, souligner','Lập luận 3: nói rõ, diễn đạt lại, nhấn mạnh',`
+|| Mục đích | Mẫu câu
+| Nói rõ thêm | À ce propos, il faut ajouter que… / À ce sujet, on peut préciser que… / Je tiens à préciser que…
+| Diễn đạt lại | En d'autres termes… / Autrement dit…
+| Nhấn mạnh | Soulignons que… / Il faut souligner que… / Remarquons que… / On peut insister sur le fait que…
+| Ước chừng, đánh giá | J'estime que…
+> Il n'a pas répondu ; autrement dit, il refuse. = Anh ấy không trả lời; nói cách khác là từ chối.
+> On peut insister sur le fait que l'eau est une ressource limitée. = Có thể nhấn mạnh rằng nước là tài nguyên có hạn.
+! **Soulignons**, **remarquons** là impératif ngôi nous, nghĩa là "ta hãy…". Chỉ dùng khi trình bày trang trọng.
+! **tenir à** + infinitif: rất muốn, nhất định muốn làm gì.
+`,`
+Autrement ___, tu ne viens pas. = Nói cách khác là bạn không đến. | dit;dire;parlé;mot | autrement dit: nói cách khác.
+En d'autres ___, le projet est abandonné. = Nói cách khác, dự án bị bỏ. | termes;façons de;dits;paroles que | en d'autres termes.
+Je ___ à préciser que je n'étais pas présent. = Tôi muốn nói rõ là tôi không có mặt. | tiens;veux;dois;peux | tenir à + infinitif.
+Il faut ___ l'importance de l'éducation. = Cần nhấn mạnh tầm quan trọng của giáo dục. | souligner;soulignons;insister;remarquons | souligner quelque chose. insister cần có sur.
+On peut insister ___ le fait que les prix ont doublé. = Có thể nhấn mạnh rằng giá đã tăng gấp đôi. | sur;à;de;avec | insister sur.
+À ce ___, il faut ajouter que l'entrée est gratuite. = Về chuyện này, cần nói thêm là vào cửa miễn phí. | propos;avis;terme;fait | à ce propos: nhân nói về điều đó.
+___ que ces chiffres datent de 2020. = Ta hãy lưu ý rằng các số liệu này từ năm 2020. | Remarquons;Remarquer;Remarque;Remarqué | Impératif ngôi nous.
+J'___ que ce travail demandera trois mois. = Tôi ước tính công việc này cần ba tháng. | estime;insiste;ajoute à;assure de | estimer que: đánh giá, ước chừng.
+À ce sujet, on peut ___ que le site existe en vietnamien. = Về việc này, có thể nói rõ là trang web có tiếng Việt. | préciser;insister;parler;douter | préciser que: nói rõ rằng.
+On peut insister sur le ___ qu'aucun élève n'a triché. = Có thể nhấn mạnh rằng không học sinh nào gian lận. | fait;point;sujet;propos | insister sur le fait que.
+~Il faut souligner que ce choix est définitif. = Cần nhấn mạnh rằng lựa chọn này là cuối cùng.
+`],
+[2,'doubles','Les doubles pronoms','Hai đại từ cùng lúc trong câu',`
+Khi một câu có hai đại từ bổ ngữ, chúng đứng trước động từ theo thứ tự cố định:
+|| 1 | 2 | 3 | 4 | 5
+| me, te, se, nous, vous | le, la, les | lui, leur | y | en
+> Tu me prêtes ton vélo ? – Oui, je te le prête. = Bạn cho tôi mượn xe đạp nhé? – Ừ, tôi cho bạn mượn.
+> J'envoie les photos à Zoé : je les lui envoie. = Tôi gửi ảnh cho Zoé: tôi gửi chúng cho cô ấy.
+> Il y a du thé ? Je vous en sers. = Có trà à? Tôi rót cho các bạn nhé.
+# Vị trí trong câu
+|| Trường hợp | Ví dụ
+| Thì kép: trước avoir/être | Je le lui ai dit.
+| Hai động từ: trước nguyên thể | Je vais le lui dire.
+| Phủ định: ne + đại từ + động từ + pas | Je ne le lui dis pas.
+! Hai ngôi thứ ba: **le, la, les** đứng trước **lui, leur**. Còn **me, te, nous, vous** đứng trước **le, la, les**.
+! **y** và **en** luôn ở cuối. lui + en thành **lui en**, m' + en thành **m'en**.
+! COD hay COI? prévenir quelqu'un: il **nous** prévient là COD. dire à quelqu'un: il **nous** a dit là COI.
+`,`
+Ce livre est à Paul. Je ___ rends demain. = Sách này của Paul. Mai tôi trả nó cho anh ấy. | le lui;lui le;se le;le leur | le đứng trước lui.
+Tu veux mon adresse ? Je ___ donne. = Bạn muốn địa chỉ của tôi không? Tôi cho bạn. | te la;la te;te le;la lui | te đứng trước la. adresse là giống cái.
+Les enfants veulent des bonbons. Je ___ donne deux. = Bọn trẻ muốn kẹo. Tôi cho chúng hai cái. | leur en;en leur;les en;leur y | leur trước en. en luôn ở cuối.
+Il a la clé, il va ___ apporter. = Anh ấy có chìa khoá, anh ấy sẽ mang đến cho chúng tôi. | nous l';l'nous;la nous;nous en | nous trước la, la rút thành l' trước nguyên âm.
+La vérité ? Je ne ___ ai pas dite, à mes parents. = Sự thật ư? Tôi chưa nói với bố mẹ. | la leur;leur la;les la;la lui | la trước leur. COD la đứng trước nên dite thêm e.
+Tes clés sont au bureau ? Oui, je ___ ai laissées. = Chìa khoá của bạn ở văn phòng à? Ừ, tôi để chúng ở đó. | les y;y les;leur y;les en | y đứng cuối.
+Du café ? Merci, on ___ a déjà servi. = Cà phê à? Cảm ơn, họ rót cho tôi rồi. | m'en;en me;me l';m'y | me trước en.
+Tu parles de ce film à ta sœur ? Oui, je ___ parle. = Bạn kể về phim này với chị bạn à? Ừ, tôi có kể. | lui en;en lui;la lui;lui y | parler de quelque chose: en. à ta sœur: lui.
+Ces documents, je vais ___ envoyer ce soir, monsieur. = Tài liệu này tối nay tôi sẽ gửi cho ông. | vous les;les vous;vous en;leur les | vous đứng trước les.
+Dans « Il nous a dit la vérité », « nous » est un ___. = Trong câu này, nous là loại bổ ngữ nào? | COI;COD;sujet;attribut | dire à quelqu'un nên nous là COI.
+~Je ne le lui ai pas encore dit. = Tôi vẫn chưa nói điều đó với anh ấy.
+~Elle va nous en parler demain. = Ngày mai cô ấy sẽ nói với chúng tôi về chuyện đó. | demain elle va nous en parler
+`],
+[2,'doubles-imp','Les doubles pronoms à l’impératif','Hai đại từ trong câu mệnh lệnh',`
+# Khẳng định: đại từ đứng sau động từ, có gạch nối
+|| Động từ | 1 | 2 | 3
+| donne | -le, -la, -les | -moi, -toi, -lui, -nous, -vous, -leur | -en
+> Donne-le-moi ! = Đưa nó cho tôi!
+> Montrez-la-leur ! = Hãy cho họ xem nó!
+> Achète-lui-en ! = Mua cho nó một ít đi!
+# Phủ định: quay lại trước động từ, thứ tự như câu thường
+> Ne me le donne pas ! = Đừng đưa nó cho tôi!
+> Ne la leur montrez pas ! = Đừng cho họ xem nó!
+! **moi, toi** + **en** thành **m'en, t'en**: donne-m'en, va-t'en.
+! Câu khẳng định: le, la, les luôn đứng trước, kể cả với moi: **donne-le-moi**, không viết "donne-moi-le".
+`,`
+J'ai besoin de ce stylo. Donne-___ ! = Tôi cần cây bút này. Đưa nó cho tôi! | le-moi;moi-le;me-le;le-me | Khẳng định: COD trước, moi sau.
+Tes parents attendent la nouvelle. Annonce-___ ! = Bố mẹ bạn đang chờ tin. Báo cho họ đi! | la-leur;leur-la;les-la;la-lui | COD la đứng trước leur.
+Paul veut voir les photos. Envoie-___ ! = Paul muốn xem ảnh. Gửi cho anh ấy đi! | les-lui;lui-les;leur-les;les-leur | les đứng trước lui.
+Il reste du gâteau ? Donne-___ un peu, j'ai faim ! = Còn bánh à? Cho tôi một ít, tôi đói! | m'en;moi-en;en-moi;me-le | moi + en thành m'en.
+C'est un secret. Ne ___ dis pas ! = Đây là bí mật. Đừng nói với anh ấy! | le lui;lui le;le-lui;lui-le | Phủ định: le lui đứng trước động từ, không gạch nối.
+Garde ce cadeau, ne ___ rends pas ! = Giữ món quà đi, đừng trả lại tôi! | me le;le me;le-moi;moi le | Phủ định: me trước le.
+Les élèves n'ont pas de cahiers. Achetez-___ ! = Học sinh không có vở. Hãy mua cho các em! | leur-en;en-leur;les-en;leur-les | en đứng cuối.
+Vos chaussures sont sales, retirez-___ ! = Giày của bạn bẩn, cởi ra đi! | les;leur;en les;vous-les | Chỉ có một đại từ COD: les.
+Ce vin est mauvais, ne ___ servez pas aux invités ! = Rượu này dở, đừng rót cho khách! | le;leur;en leur;lui | aux invités đã có trong câu, chỉ cần le cho vin.
+Tu m'as promis une histoire. Raconte-___ ! = Bạn đã hứa kể chuyện cho tôi. Kể đi! | la-moi;moi-la;me la;la-me | histoire là giống cái: la, rồi moi.
+Ne ___ en parlez pas, elle serait triste. = Đừng nói với cô ấy chuyện đó, cô ấy sẽ buồn. | lui;la;leur;elle | parler à quelqu'un: lui, đứng trước en.
+~Ne les leur prête pas. = Đừng cho họ mượn chúng.
+`],
+[2,'ind-subj','Indicatif ou subjonctif ?','Khi nào dùng indicatif, khi nào dùng subjonctif',`
+|| Indicatif: sự thật, chắc chắn | Subjonctif: cảm xúc, ý muốn, nghi ngờ
+| être sûr, certain, persuadé que | douter que, ne pas être sûr que
+| savoir, se souvenir que | vouloir, souhaiter, préférer, accepter, refuser que
+| dire, annoncer, affirmer que | être heureux, triste ; regretter que
+| voir, entendre, sentir que | il faut, il est nécessaire, il est important que
+| il est vrai, évident que | il est normal, rare, dommage que
+| il est probable que | il est possible, il se peut, il semble que
+| espérer que | attendre que, avoir peur que
+> J'espère que tu vas bien. = Tôi mong bạn khoẻ.
+> Je souhaite que tu ailles bien. = Tôi chúc bạn khoẻ.
+# Cách chia subjonctif présent
+Lấy gốc của **ils** ở hiện tại + e, es, e, ent; **nous, vous** giống imparfait: que je vienne, que nous venions.
+Bất quy tắc: être (sois), avoir (aie), aller (aille), faire (fasse), pouvoir (puisse), savoir (sache), vouloir (veuille).
+! **espérer que** đi với indicatif, dù nghĩa là hy vọng.
+! **il est probable** + indicatif, nhưng **il est possible** + subjonctif.
+! penser, croire + indicatif. Khi phủ định thì thường dùng subjonctif: je ne pense pas qu'il **soit** là.
+`,`
+Je suis sûr qu'il ___ demain. = Tôi chắc ngày mai anh ấy sẽ đến. | viendra;vienne;soit venu;venir | être sûr que: chắc chắn, dùng indicatif.
+Je doute qu'il ___ la vérité. = Tôi nghi là anh ấy không nói thật. | dise;dit;dira;disait | douter que đi với subjonctif.
+J'espère que vous ___ content. = Tôi hy vọng ông hài lòng. | êtes;soyez;étant;être | espérer que đi với indicatif.
+Il faut que nous ___ avant midi. = Chúng ta phải đi trước buổi trưa. | partions;partons;partirons;partirions | il faut que đi với subjonctif.
+Il est probable qu'elle ___ en retard. = Có lẽ cô ấy sẽ trễ. | sera;soit;ait été;fût | il est probable que: khả năng cao, indicatif.
+Il est possible qu'elle ___ en retard. = Có thể cô ấy sẽ trễ. | soit;sera;est;serait | il est possible que đi với subjonctif.
+Mes parents veulent que je ___ médecine. = Bố mẹ muốn tôi học y. | fasse;fais;ferai;faisais | vouloir que đi với subjonctif.
+Je sais que tu ___ nager. = Tôi biết bạn bơi được. | peux;puisses;puisse;pouvoir | savoir que đi với indicatif.
+Je suis triste que vous ___ déjà. = Tôi buồn vì các bạn đi sớm thế. | partiez;partez;partirez;partiriez | Cảm xúc đi với subjonctif.
+Il est évident que ce prix ___ trop élevé. = Rõ ràng giá này quá cao. | est;soit;ait;être | il est évident que đi với indicatif.
+Je ne pense pas qu'il ___ la réponse. = Tôi không nghĩ anh ấy biết câu trả lời. (savoir) | sache;saurais;sachent;savons | Phủ định của penser thường kéo theo subjonctif.
+Il est rare que nous ___ au restaurant. (aller) = Hiếm khi chúng tôi đi ăn nhà hàng. | >allions | il est rare que + subjonctif: que nous allions.
+~Il faut que tu sois patient. = Bạn cần phải kiên nhẫn.
+`],
+[2,'subj-passe','Le subjonctif passé','Subjonctif quá khứ',`
+Dùng khi hành động sau **que** xảy ra trước động từ chính. Cách tạo: **avoir / être ở subjonctif présent + participe passé**.
+|| parler | venir | se tromper
+| que j'aie parlé | que je sois venu(e) | que je me sois trompé(e)
+| que tu aies parlé | que tu sois venu(e) | que tu te sois trompé(e)
+| qu'il ait parlé | qu'il soit venu | qu'il se soit trompé
+| que nous ayons parlé | que nous soyons venu(e)s | que nous nous soyons trompé(e)s
+| que vous ayez parlé | que vous soyez venu(e)(s) | que vous vous soyez trompé(e)(s)
+| qu'ils aient parlé | qu'ils soient venus | qu'ils se soient trompés
+> Je suis content que tu aies réussi. = Tôi vui vì bạn đã đỗ.
+> Elle regrette que nous soyons partis si tôt. = Cô ấy tiếc vì chúng tôi đã về sớm quá.
+! So sánh: je suis content que tu **viennes** (sẽ đến), je suis content que tu **sois venu** (đã đến rồi).
+`,`
+Je suis ravi que vous ___ réussi l'examen. = Tôi rất vui vì các bạn đã đỗ. | ayez;avez;aurez;soyez | avoir ở subjonctif ngôi vous: ayez.
+Il est dommage qu'elle ___ partie si vite. = Tiếc là cô ấy đã đi nhanh quá. | soit;est;ait;était | partir dùng être: soit partie.
+Je regrette que tu n'___ pas appelé hier. = Tôi tiếc là hôm qua bạn đã không gọi. | aies;as;auras;ais | que tu aies.
+Il craint que ses clés ___ tombées dans la rue. = Anh ấy sợ chìa khoá đã rơi ngoài đường. | soient;aient;sont;seront | tomber dùng être, ngôi số nhiều: soient.
+Nous doutons qu'ils ___ compris. = Chúng tôi nghi là họ chưa hiểu. | aient;ont;soient;ayent | comprendre dùng avoir: aient compris.
+C'est normal que nous nous ___ trompés. = Chuyện chúng tôi nhầm là bình thường. | soyons;ayons;sommes;étions | Động từ phản thân dùng être: soyons.
+Je suis content que tu sois ___ à ma fête samedi dernier. = Tôi vui vì bạn đã đến tiệc của tôi thứ bảy tuần trước. (Hugo, venir) | venu;viennes;venir;vienne | sois + participe passé.
+Elle est déçue qu'on ___ oublié son anniversaire. = Cô ấy thất vọng vì mọi người quên sinh nhật. | ait;a;soit;aie | on chia như il: ait.
+Je ne crois pas qu'il ait ___ cette lettre. (écrire) = Tôi không tin là anh ấy đã viết lá thư này. | >écrit | Participe passé của écrire là écrit.
+Je suis fier que vous ayez ___ la vérité. (dire) = Tôi tự hào vì các bạn đã nói sự thật. | >dit | Participe passé của dire là dit.
+~Je suis désolé que tu aies attendu. = Tôi xin lỗi vì để bạn phải đợi.
+`],
+[3,'but','Exprimer le but','Diễn đạt mục đích: pour, pour que, afin de…',`
+|| Theo sau là | Từ nối
+| infinitif (cùng chủ ngữ) | pour, afin de, dans le but de, en vue de, de façon à, de manière à, dans l'intention de, histoire de (thân mật)
+| subjonctif (khác chủ ngữ) | pour que, afin que, de façon que, de manière que, de sorte que
+| danh từ | pour, en vue de
+> Je note tout pour ne rien oublier. = Tôi ghi hết để không quên gì.
+> Je note tout pour que tu n'oublies rien. = Tôi ghi hết để bạn không quên gì.
+> Elle s'entraîne en vue du marathon. = Cô ấy tập luyện nhắm tới cuộc marathon.
+# Mục đích hay kết quả?
+**de sorte que, de façon que, de manière que** + subjonctif là mục đích (muốn vậy), + indicatif là kết quả (đã xảy ra).
+> Parle fort de sorte qu'on t'entende. = Nói to lên để mọi người nghe được.
+> Il a parlé fort, de sorte qu'on l'a entendu. = Anh ấy nói to, nên mọi người đã nghe được.
+! Phủ định đặt cả **ne pas** trước động từ: pour ne pas tomber.
+! Cụm cố định: **à cette fin**, **dans ce but** (không nói "à ce but").
+`,`
+Je parle lentement pour que tout le monde ___. = Tôi nói chậm để mọi người hiểu. | comprenne;comprend;comprendra;comprendre | pour que đi với subjonctif.
+Il économise ___ acheter une maison. = Anh ấy tiết kiệm để mua nhà. | afin d';afin qu';pour qu';de sorte qu' | Cùng chủ ngữ: afin de + infinitif.
+Elle révise en ___ de l'examen. = Cô ấy ôn bài để chuẩn bị thi. | vue;but;fin;sorte | en vue de + danh từ.
+Fermez la porte afin que le chat ne ___ pas. = Đóng cửa lại để mèo không ra ngoài. | sorte;sort;sortira;sortir | afin que đi với subjonctif: qu'il sorte.
+Je mets un réveil pour ___ en retard. = Tôi đặt báo thức để không bị trễ. | ne pas être;n'être;ne suis pas;n'étant pas | pour ne pas + infinitif.
+On va marcher un peu, ___ de prendre l'air. = Mình đi dạo chút cho thoáng. (thân mật) | histoire;manière;façon;vue | histoire de + infinitif, văn nói thân mật.
+Il a crié, de sorte que tout le monde l'___ entendu. = Anh ấy hét lên, nên ai cũng đã nghe. | a;ait;aie;aurait | Kết quả có thật: indicatif.
+Place-toi ici de sorte que je te ___ bien. = Đứng đây để tôi nhìn rõ bạn. | voie;vois;verrai;voyais | Mục đích: subjonctif của voir là voie.
+Nous voulons réduire les déchets. ___ ce but, nous vendons en vrac. = Chúng tôi muốn giảm rác. Nhằm mục đích đó, chúng tôi bán hàng không bao bì. | Dans;À;En;Pour que | Cụm đúng là dans ce but.
+Range les produits de ___ à libérer de la place. = Xếp hàng sao cho có thêm chỗ. | façon;sorte;but;fin | de façon à + infinitif.
+Je t'écris pour que tu ___ la nouvelle. (savoir) = Tôi viết để bạn biết tin. | >saches | Subjonctif của savoir: que tu saches.
+~Elle travaille dur pour réussir son concours. = Cô ấy học chăm để đỗ kỳ thi. | pour réussir son concours elle travaille dur
+`],
+[3,'but-mots','Les noms et les verbes du but','Danh từ và động từ chỉ mục đích',`
+|| Danh từ | Nghĩa
+| le but, l'objectif (m.) | mục đích, mục tiêu
+| l'intention (f.) | ý định
+| le projet | dự định, kế hoạch
+| l'ambition (f.) | tham vọng
+| la visée | mục tiêu nhắm tới
+| l'enjeu (m.) | điều được mất, vấn đề quan trọng đặt ra
+|| Động từ | Nghĩa
+| viser à + infinitif | nhằm
+| avoir pour but / pour objectif de + infinitif | có mục tiêu là
+| atteindre un but | đạt mục tiêu
+| poursuivre un but | theo đuổi mục tiêu
+| être destiné à | dành cho, nhằm để
+| faire en sorte de + inf. / que + subj. | thu xếp sao cho
+| faire tout pour + inf. / pour que + subj. | làm mọi cách để
+> Cette loi vise à protéger les locataires. = Luật này nhằm bảo vệ người thuê nhà.
+> Fais en sorte que tout soit prêt. = Hãy thu xếp để mọi thứ sẵn sàng.
+! **le but** đọc có âm /t/ cuối hay không đều được. **atteindre** chia: j'atteins, nous atteignons, atteint.
+`,`
+Cette campagne ___ à sensibiliser les jeunes. = Chiến dịch này nhằm nâng cao nhận thức của giới trẻ. | vise;a pour but;poursuit;atteint | viser à + infinitif.
+Notre association a ___ but d'aider les réfugiés. = Hội của chúng tôi có mục đích giúp người tị nạn. | pour;comme de;à;en vue | avoir pour but de.
+Après deux ans d'efforts, elle a enfin ___ son objectif. = Sau hai năm nỗ lực, cô ấy cuối cùng đã đạt mục tiêu. | atteint;poursuivi;visé;destiné | atteindre un objectif: đạt được.
+Ce fonds est ___ à financer la recherche. = Quỹ này dùng để tài trợ nghiên cứu. | destiné;visé;atteint;poursuivi | être destiné à.
+Je ferai en ___ d'arriver tôt. = Tôi sẽ thu xếp để đến sớm. | sorte;but;fin;façon | faire en sorte de + infinitif.
+Faites en sorte que chacun ___ participer. = Hãy làm sao để ai cũng tham gia được. | puisse;peut;pourra;pouvoir | faire en sorte que + subjonctif.
+Je n'ai pas l'___ de démissionner. = Tôi không có ý định nghỉ việc. | intention;enjeu;objectif que;visée | avoir l'intention de.
+L'___ de ces élections est énorme : l'avenir du pays en dépend. = Điều đặt ra trong kỳ bầu cử này rất lớn: tương lai đất nước phụ thuộc vào nó. | enjeu;intention;ambition;envie | enjeu: điều được mất, vấn đề hệ trọng.
+Elle a l'___ de devenir ministre. = Cô ấy có tham vọng làm bộ trưởng. | ambition;enjeu;objet;atteinte | avoir l'ambition de.
+Il a tout fait pour que sa fille ___ des études. = Ông ấy làm mọi cách để con gái được học hành. | fasse;fait;fera;faisait | faire tout pour que + subjonctif.
+~Ce projet vise à réduire la pollution. = Dự án này nhằm giảm ô nhiễm.
+`],
+[3,'hypothese','L’hypothèse avec si','Câu giả thuyết với si',`
+|| Giả thuyết về | Si + | Mệnh đề chính
+| hiện tại, tương lai | imparfait | conditionnel présent
+| quá khứ, kết quả ở hiện tại | plus-que-parfait | conditionnel présent
+| quá khứ, kết quả ở quá khứ | plus-que-parfait | conditionnel passé
+> Si j'avais du temps, j'apprendrais le piano. = Nếu có thời gian, tôi sẽ học piano.
+> Si tu avais mieux dormi, tu serais moins fatigué maintenant. = Nếu bạn ngủ ngon hơn, giờ bạn đã đỡ mệt.
+> Si nous avions su, nous serions restés chez nous. = Nếu biết trước, chúng tôi đã ở nhà.
+! Sau **si** giả thuyết không bao giờ có conditionnel: si j'**avais**, không phải "si j'aurais".
+! si + il(s) thành **s'il(s)**, nhưng si elle, si on giữ nguyên.
+! Từ chỉ thời gian giúp chọn thì: **aujourd'hui, maintenant** gợi conditionnel présent; **hier, ce jour-là** gợi conditionnel passé.
+`,`
+Si j'___ riche, je voyagerais toute l'année. = Nếu giàu, tôi sẽ đi du lịch quanh năm. | étais;serais;suis;serai | si + imparfait. Sau si không có conditionnel.
+Si tu habitais plus près, on ___ se voir plus souvent. = Nếu bạn ở gần hơn, mình có thể gặp nhau thường hơn. | pourrait;pouvait;peut;pourra | Mệnh đề chính ở conditionnel présent.
+Si vous m'aviez prévenu, je ___ venu vous chercher. = Nếu bạn báo trước, tôi đã đến đón. | serais;aurais;étais;serai | Conditionnel passé của venir dùng être: serais venu.
+Si elle avait étudié le chinois, elle ___ à Pékin aujourd'hui. = Nếu cô ấy đã học tiếng Trung, hôm nay cô ấy đang làm việc ở Bắc Kinh. | travaillerait;aurait travaillé;travaillait;travaillera | aujourd'hui: kết quả ở hiện tại, conditionnel présent.
+S'il ___ plus tôt, il n'aurait pas raté le bus hier. = Nếu đi sớm hơn, hôm qua anh ấy đã không lỡ xe buýt. | était parti;partait;serait parti;partirait | Giả thuyết quá khứ: plus-que-parfait.
+Si on avait réservé, on ___ une table hier soir. = Nếu đã đặt trước, tối qua mình đã có bàn. | aurait eu;aurait;avait eu;aura | hier soir: conditionnel passé.
+Que ___-tu si tu perdais ton passeport ? = Bạn sẽ làm gì nếu mất hộ chiếu? | ferais;faisais;feras;aurais fait | si + imparfait đi với conditionnel présent.
+Si je n'avais pas quitté Hanoï, je ne ___ pas ici maintenant. = Nếu tôi không rời Hà Nội, giờ tôi đã không ở đây. | serais;aurais été;étais;suis | maintenant: conditionnel présent.
+Si nous ___ le code, nous ouvririons la porte. (avoir) = Nếu có mã, chúng tôi sẽ mở cửa. | >avions | si + imparfait: nous avions.
+Si tu m'écoutais, tu ne ___ pas cette erreur. (faire) = Nếu bạn nghe tôi, bạn sẽ không mắc lỗi này. | >ferais | Conditionnel présent của faire: tu ferais.
+~Si j'avais su, je ne serais pas venu. = Nếu biết trước, tôi đã không đến. | je ne serais pas venu si j'avais su
+`],
+[3,'cond-passe','Le conditionnel passé','Thì điều kiện quá khứ',`
+Cách tạo: **avoir / être ở conditionnel présent + participe passé**.
+|| aimer | partir
+| j'aurais aimé | je serais parti(e)
+| tu aurais aimé | tu serais parti(e)
+| il / elle / on aurait aimé | il serait parti / elle serait partie
+| nous aurions aimé | nous serions parti(e)s
+| vous auriez aimé | vous seriez parti(e)(s)
+| ils / elles auraient aimé | ils seraient partis / elles seraient parties
+# Dùng để làm gì
+|| Cách dùng | Ví dụ
+| Tiếc nuối | J'aurais voulu être musicien.
+| Trách móc | Tu aurais pu m'appeler !
+| Lời khuyên muộn | Vous auriez dû réserver.
+| Tin chưa xác nhận | L'accident aurait fait deux blessés.
+> J'aurais aimé te voir avant ton départ. = Tôi đã muốn gặp bạn trước khi bạn đi.
+> Le ministre aurait démissionné. = Nghe nói bộ trưởng đã từ chức.
+! **avoir dû** ở conditionnel: tu **aurais dû** (đáng lẽ bạn phải). **avoir pu**: tu **aurais pu** (đáng lẽ bạn đã có thể).
+`,`
+J'___ aimé devenir pilote. = Tôi đã từng muốn trở thành phi công. | aurais;serais;étais;suis | aimer dùng avoir: j'aurais aimé.
+Tu ___ dû me prévenir ! = Đáng lẽ bạn phải báo tôi chứ! | aurais;serais;seras;étais | tu aurais dû: lời trách.
+Sans toi, nous ___ partis sans les billets. = Không có bạn, chúng tôi đã đi mà quên vé. | serions;aurions;avions;aurons | partir dùng être.
+Selon la presse, le voleur ___ quitté le pays. = Theo báo chí, tên trộm có thể đã rời đất nước. | aurait;serait;était;sera | Tin chưa xác nhận: conditionnel passé. quitter dùng avoir.
+Vous ___ pu demander la permission ! = Đáng lẽ bạn đã có thể xin phép! | auriez;seriez;étiez;serez | vous auriez pu: trách móc.
+Elles se ___ perdues sans le GPS. = Không có GPS thì các cô ấy đã bị lạc. | seraient;auraient;avaient;ont | Động từ phản thân dùng être.
+À ta place, j'aurais ___ l'offre. (accepter) = Ở địa vị bạn, tôi đã nhận lời đề nghị. | >accepté | aurais + participe passé.
+On aurait ___ te le dire plus tôt. (devoir) = Đáng lẽ mọi người phải nói bạn biết sớm hơn. | >dû | Participe passé của devoir: dû, có dấu mũ.
+Cette phrase exprime quoi : « Tu aurais pu ranger ! » ? ___ = Câu này diễn đạt điều gì? | Un reproche;Un souhait poli;Une information;Un ordre | tu aurais pu… thường là lời trách móc.
+Marie ___ venue, mais elle travaillait. = Marie đã định đến, nhưng cô ấy phải làm việc. | serait;aurait;sera;soit | venir dùng être.
+~Nous aurions préféré rester à la maison. = Chúng tôi đã thích ở nhà hơn.
+`],
+[3,'hyp-autres','L’hypothèse sans si','Giả thuyết không dùng si',`
+|| Theo sau là | Cấu trúc
+| subjonctif | en admettant que, à supposer que (giả sử), à condition que (với điều kiện), à moins que (trừ khi)
+| conditionnel | au cas où (phòng khi), dans l'hypothèse où
+| infinitif | à condition de, à moins de, faute de (vì không)
+| danh từ | en cas de, avec, sans, en l'absence de
+> Prends un pull, au cas où il ferait froid. = Mang áo len đi, phòng khi trời lạnh.
+> Je viendrai, à condition que tu m'invites. = Tôi sẽ đến, với điều kiện bạn mời.
+> En cas d'incendie, prenez l'escalier. = Khi có hoả hoạn, hãy đi cầu thang bộ.
+# Hai cách khác
+|| Cấu trúc | Ví dụ
+| conditionnel + conditionnel (văn nói) | Tu me le demanderais, je dirais oui.
+| gérondif + conditionnel | En dormant plus, tu te sentirais mieux.
+! **à moins que** thường kèm **ne** không mang nghĩa phủ định: à moins qu'il **ne** pleuve (trừ khi trời mưa).
+! **au cas où** + conditionnel, không dùng subjonctif.
+`,`
+Note mon numéro, au cas où tu ___ perdu. = Ghi số tôi đi, phòng khi bạn bị lạc. | serais;sois;seras;être | au cas où đi với conditionnel.
+Tu peux sortir à condition que tu ___ tes devoirs. = Con được ra ngoài với điều kiện làm xong bài. | fasses;fais;feras;ferais | à condition que đi với subjonctif.
+On mangera dehors, à ___ qu'il ne pleuve. = Mình sẽ ăn ngoài trời, trừ khi trời mưa. | moins;condition;supposer;cas | à moins que… ne: trừ khi.
+___ de temps, je n'ai pas fini le rapport. = Vì thiếu thời gian, tôi chưa xong báo cáo. | Faute;Sans;À moins;En cas | faute de + danh từ hoặc infinitif: vì thiếu.
+En ___ de problème, appelez ce numéro. = Nếu có vấn đề, hãy gọi số này. | cas;condition;moins;hypothèse | en cas de + danh từ.
+À supposer qu'il ___ raison, que faire ? = Giả sử anh ấy đúng thì làm gì? | ait;a;aura;aurait | à supposer que đi với subjonctif.
+En ___ le métro, tu arriverais plus vite. = Nếu đi metro, bạn sẽ đến nhanh hơn. | prenant;prendre;pris;prendrais | Gérondif: en + participe présent.
+Tu ___ à ma place, tu ferais quoi ? = Bạn mà ở vị trí tôi thì bạn làm gì? | serais;seras;sois;étant | Văn nói: conditionnel + conditionnel.
+Vous serez remboursé à condition ___ présenter le reçu. = Bạn được hoàn tiền với điều kiện xuất trình biên lai. | de;que;où;à | à condition de + infinitif.
+___ ton aide, j'aurais échoué. = Không có bạn giúp, tôi đã thất bại. | Sans;Faute;En cas;À moins | sans + danh từ thay cho si… ne pas.
+Dans l'hypothèse ___ le vol serait annulé, l'hôtel est remboursé. = Trong trường hợp chuyến bay bị huỷ, khách sạn được hoàn tiền. | où;que;dont;si | dans l'hypothèse où + conditionnel.
+~Avec un peu de chance, nous gagnerions le match. = Với một chút may mắn, chúng ta sẽ thắng trận. | nous gagnerions le match avec un peu de chance
+`],
+[4,'cause','La cause : car, étant donné que, de peur que…','Nguyên nhân: từ nối + mệnh đề',`
+|| Từ nối + indicatif | Sắc thái
+| car, parce que | vì
+| étant donné que, vu que, du fait que | xét vì, do (sự việc ai cũng thấy)
+| puisque, dès l'instant où, à partir du moment où | vì đã… thì (lý do hiển nhiên)
+| maintenant que | giờ thì… nên
+| d'autant (plus) que | nhất là vì, càng… vì
+| c'est que | đó là vì
+|| Từ nối + subjonctif | Sắc thái
+| ce n'est pas que | không phải là vì
+| de peur que, de crainte que (+ ne) | vì sợ rằng
+> Vu qu'il pleut, le match est reporté. = Vì trời mưa, trận đấu bị hoãn.
+> Je suis pressé, d'autant plus que le musée ferme à 17 h. = Tôi vội, nhất là vì bảo tàng đóng cửa lúc 17 giờ.
+> Ce n'est pas que je sois fâché, c'est que je suis fatigué. = Không phải là tôi giận, mà là tôi mệt.
+! Sau **de peur que**, **de crainte que** thường có **ne** không mang nghĩa phủ định: de peur qu'il **ne** tombe (sợ nó ngã).
+`,`
+___ donné que le train est en retard, nous prendrons un taxi. = Vì tàu trễ, chúng tôi sẽ đi taxi. | Étant;Été;Ayant;Être | étant donné que: xét vì.
+___ que tu es majeur, tu peux voter. = Giờ bạn đã đủ tuổi thì bạn được đi bầu. | Maintenant;De peur;Ce n'est pas;Bien | maintenant que + indicatif.
+Il parle bas de peur que le bébé ne se ___. = Anh ấy nói nhỏ vì sợ em bé thức giấc. | réveille;réveillera;réveillait;réveiller | de peur que đi với subjonctif, cùng dạng "réveille".
+Ce n'est pas qu'il ___ méchant, c'est qu'il est timide. = Không phải là anh ấy xấu tính, mà là anh ấy nhút nhát. | soit;est;sera;serait | ce n'est pas que đi với subjonctif.
+Je n'irai pas, d'___ plus que je n'aime pas danser. = Tôi sẽ không đi, nhất là vì tôi không thích nhảy. | autant;ailleurs;abord;après | d'autant plus que.
+___ que les prix augmentent, nous dépensons moins. = Vì giá tăng, chúng tôi chi tiêu ít lại. | Vu;Vue;Voir;Vus | vu que không đổi dạng.
+Du ___ qu'il a déménagé, il a changé d'école. = Do chuyển nhà nên cậu ấy đổi trường. | fait;moment;coup de;point | du fait que: do việc là.
+À partir du ___ où tu signes, tu es responsable. = Một khi bạn đã ký, bạn chịu trách nhiệm. | moment;fait;temps que;cas | à partir du moment où.
+Elle a pris un parapluie de crainte qu'il ne ___. (pleuvoir) = Cô ấy mang ô vì sợ trời mưa. | >pleuve | Subjonctif của pleuvoir: qu'il pleuve.
+Vu qu'il ___ tard, rentrons. = Vì đã muộn, mình về thôi. | est;soit;serait;ait | vu que đi với indicatif.
+~Étant donné que je suis malade, je reste chez moi. = Vì tôi ốm nên tôi ở nhà. | je reste chez moi étant donné que je suis malade
+`],
+[4,'cause-nom','La cause : grâce à, à force de, pour avoir…','Nguyên nhân: + danh từ hoặc động từ nguyên thể',`
+|| + danh từ | Sắc thái
+| à cause de | vì (thường là kết quả xấu)
+| grâce à | nhờ (kết quả tốt)
+| étant donné, du fait de | do
+| à la suite de | sau, do hậu quả của
+| par manque de | do thiếu
+| sous (le) prétexte de | lấy cớ
+|| + infinitif | Sắc thái
+| à force de | do làm mãi, làm nhiều
+| de peur de, de crainte de | vì sợ
+| pour + infinitif passé | vì đã (bị phạt, được khen…)
+> Grâce à ses voisins, il a retrouvé son chien. = Nhờ hàng xóm, anh ấy tìm lại được chó.
+> À force de crier, elle a perdu sa voix. = Do la hét nhiều, cô ấy mất giọng.
+> Il a eu une amende pour avoir roulé trop vite. = Anh ấy bị phạt vì đã chạy quá nhanh.
+! **étant donné** đứng trước danh từ thì không cần de: étant donné la situation.
+! **de peur de** + infinitif khi cùng chủ ngữ; khác chủ ngữ thì dùng **de peur que** + subjonctif.
+`,`
+___ à ton aide, j'ai trouvé un appartement. = Nhờ bạn giúp, tôi đã tìm được căn hộ. | Grâce;À cause;Faute;Suite de | Kết quả tốt: grâce à.
+À ___ de répéter, il connaît son texte par cœur. = Do lặp đi lặp lại, anh ấy thuộc lòng lời thoại. | force;cause;suite;peur | à force de + infinitif.
+Il a été puni ___ avoir triché. = Cậu ấy bị phạt vì đã gian lận. | pour;de;par;à | pour + infinitif passé nêu lý do.
+Elle ne dit rien de peur ___ blesser son ami. = Cô ấy không nói gì vì sợ làm bạn tổn thương. | de;que;à;pour | Cùng chủ ngữ: de peur de + infinitif.
+À la ___ d'un accident, la route est fermée. = Do một vụ tai nạn, đường bị đóng. | suite;force;peur;façon | à la suite de + danh từ.
+Le projet a échoué par ___ de moyens. = Dự án thất bại do thiếu phương tiện. | manque;force;peur que;grâce | par manque de.
+Il est parti tôt sous ___ d'un rendez-vous. = Anh ấy về sớm, lấy cớ có hẹn. | prétexte;raison;cause;suite | sous prétexte de: lý do đưa ra có thể không thật.
+Étant donné ___ prix, je préfère attendre. = Với giá này, tôi thà đợi. | le;du;au;que le | étant donné + danh từ, không có de.
+L'avion a du retard ___ cause de la neige. = Máy bay trễ vì tuyết. | à;de;par;en | à cause de.
+Elle a été félicitée pour ___ sauvé un enfant. = Cô ấy được khen vì đã cứu một đứa trẻ. | avoir;être;ayant;avait | sauver dùng avoir: pour avoir sauvé.
+~À force de travailler, elle est tombée malade. = Do làm việc nhiều, cô ấy đổ bệnh. | elle est tombée malade à force de travailler
+`],
+[4,'verbes-cc','Les verbes de cause et de conséquence','Động từ chỉ nguyên nhân và hậu quả',`
+|| Kết quả → nguyên nhân | Nghĩa
+| être dû / due à | là do
+| être causé, provoqué par | bị gây ra bởi
+| provenir de, découler de, résulter de | đến từ, bắt nguồn từ, là kết quả của
+| avoir pour origine | có nguồn gốc là
+|| Nguyên nhân → kết quả | Nghĩa
+| causer, provoquer, occasionner | gây ra
+| entraîner | kéo theo, dẫn đến
+| produire | tạo ra
+| susciter | khơi dậy (cảm xúc, phản ứng, tranh luận)
+| permettre de + infinitif | cho phép (kết quả tốt)
+> La sécheresse a entraîné une hausse des prix. = Hạn hán kéo theo giá tăng.
+> Cette hausse est due à la sécheresse. = Sự tăng giá này là do hạn hán.
+! **dû** hợp giống số, chỉ dạng giống đực số ít có dấu mũ: dû, due, dus, dues.
+! Nhìn chiều của câu trước khi chọn: A **entraîne** B, nhưng B **résulte de** A.
+`,`
+Ces erreurs sont ___ à la fatigue. = Những lỗi này là do mệt mỏi. | dues;dus;dû;due | erreurs là giống cái số nhiều: dues.
+Le retard est ___ à une panne. = Sự chậm trễ là do hỏng hóc. | dû;dus;due;dues | retard là giống đực số ít: dû.
+L'incendie a été provoqué ___ une cigarette. = Vụ cháy do một điếu thuốc gây ra. | par;de;à;pour | être provoqué par.
+Ce succès résulte ___ plusieurs années de travail. = Thành công này là kết quả của nhiều năm làm việc. | de;à;par;en | résulter de.
+Cette bactérie ___ de l'eau contaminée. = Vi khuẩn này đến từ nước bẩn. | provient;entraîne;cause;suscite | provenir de: đến từ.
+Le discours a ___ de vives réactions. = Bài phát biểu đã khơi lên những phản ứng mạnh. | suscité;résulté;découlé;provenu | susciter des réactions.
+La grève a ___ la fermeture de l'usine. = Cuộc đình công dẫn đến việc nhà máy đóng cửa. | entraîné;résulté de;découlé;provenu | Nguyên nhân đứng trước: entraîner.
+Cette application permet ___ apprendre partout. = Ứng dụng này cho phép học ở mọi nơi. | d';à;que;pour | permettre de + infinitif.
+Le conflit a ___ origine un malentendu. = Cuộc xung đột bắt nguồn từ một hiểu lầm. | pour;comme d';à l';de l' | avoir pour origine + danh từ.
+De cette règle ___ plusieurs obligations. = Từ quy định này phát sinh nhiều nghĩa vụ. | découlent;causent;entraînent;produisent | découler de. Chủ ngữ thật là plusieurs obligations.
+~La tempête a causé de gros dégâts. = Cơn bão đã gây thiệt hại lớn.
+`],
+[4,'consequence','La conséquence','Hậu quả: si bien que, tellement… que, trop… pour',`
+# Từ nối
+|| Cấu trúc | Lưu ý
+| donc, alors, par conséquent, de ce fait, c'est pourquoi | vì vậy
+| ainsi | như vậy, nhờ thế
+| aussi + đảo ngữ | vì thế (văn viết, đứng đầu câu)
+| si bien que, de sorte que + indicatif | thành ra, đến nỗi
+| d'où, de là + danh từ | do đó mà có
+# Mức độ dẫn đến kết quả
+|| Đi với | Cấu trúc
+| tính từ, trạng từ | si / tellement + adj + que
+| động từ | verbe + tant / tellement + que, à tel point que
+| danh từ | tant de / tellement de + nom + que
+| động từ nguyên thể | au point de + infinitif
+| đủ / quá để làm gì | assez / trop + adj + pour + infinitif
+> Il a tellement ri qu'il en a pleuré. = Anh ấy cười nhiều đến chảy nước mắt.
+> Elle a tant de travail qu'elle ne dort plus. = Cô ấy nhiều việc đến mức không ngủ nữa.
+> Tu es trop jeune pour conduire. = Bạn còn quá nhỏ để lái xe.
+! **aussi** đầu câu nghĩa là "vì thế", không phải "cũng": Il était tard, aussi sommes-nous rentrés.
+! Ở thì kép, **tant, tellement** đứng giữa trợ động từ và phân từ: il a tellement mangé.
+`,`
+Il a ___ de livres qu'il ne sait plus où les mettre. = Anh ấy có nhiều sách đến mức không biết để đâu. | tant;si;très;aussi | tant de + danh từ… que.
+Ce sac est ___ lourd que je ne peux pas le porter. = Cái túi này nặng đến nỗi tôi không xách nổi. | si;tant;tant de;tellement de | si + tính từ… que.
+Il était tard, ___ ai-je décidé de rentrer. = Trời đã khuya, vì thế tôi quyết định về. | aussi;donc;si bien que;alors que | aussi + đảo ngữ: vì thế.
+Il a plu toute la nuit, si ___ que la cave est inondée. = Mưa cả đêm, thành ra hầm bị ngập. | bien;bon;fort que;tant | si bien que + indicatif.
+Elle est ___ grande pour attraper la boîte. = Cô ấy đủ cao để lấy cái hộp. | assez;si;tant;tellement de | assez + tính từ + pour.
+Le café est trop chaud ___ être bu tout de suite. = Cà phê quá nóng để uống ngay. | pour;que;de;à | trop + tính từ + pour + infinitif.
+Il a crié au ___ de perdre la voix. = Anh ấy la đến mức mất giọng. | point;tel;si;tant | au point de + infinitif.
+Il n'a pas répondu, ___ ma surprise. = Anh ấy không trả lời, do đó tôi mới ngạc nhiên. | d'où;donc que;c'est pourquoi;si bien que | d'où + danh từ, không có động từ.
+Ils ont ___ mangé qu'ils sont malades. = Họ ăn nhiều đến phát ốm. | tellement;si;très;tellement de | Với động từ: tellement, tant.
+J'ai raté mon bus, c'est ___ je suis en retard. = Tôi lỡ xe buýt, đó là lý do tôi trễ. | pourquoi;parce que;donc que;d'où | c'est pourquoi nêu kết quả.
+Il fait froid à tel ___ que le lac a gelé. = Trời lạnh đến mức hồ đóng băng. | point;fait;cas;moment | à tel point que.
+~Il est trop fatigué pour sortir ce soir. = Anh ấy quá mệt để ra ngoài tối nay. | ce soir il est trop fatigué pour sortir
+`],
+[5,'ps-reg','Le passé simple : formation','Passé simple: cách chia có quy tắc',`
+Passé simple kể hành động đã xong trong quá khứ, gặp trong truyện, sử, báo chí. Khi nói, người Pháp dùng passé composé. Bạn chủ yếu cần **nhận ra** nó khi đọc.
+|| | -er (parler) | -ir, nhiều -re (finir) | dạng -us (vouloir)
+| je | parlai | finis | voulus
+| tu | parlas | finis | voulus
+| il / elle | parla | finit | voulut
+| nous | parlâmes | finîmes | voulûmes
+| vous | parlâtes | finîtes | voulûtes
+| ils / elles | parlèrent | finirent | voulurent
+> Le roi entra et les invités se levèrent. = Nhà vua bước vào và khách khứa đứng dậy.
+> Elle attendit une heure, puis elle partit. = Cô ấy đợi một tiếng, rồi rời đi.
+! **aller** chia như động từ -er: il alla, ils allèrent.
+! Động từ -re có quy tắc lấy đuôi -is: perdre → il perdit, rendre → il rendit.
+! Ngôi nous, vous luôn có dấu mũ: parlâmes, finîtes.
+! Mẹo từ participe passé (parti → il partit, voulu → il voulut) chỉ đúng với một phần động từ. Ngoại lệ: venu → il vint, vu → il vit, ouvert → il ouvrit.
+`,`
+La reine ___ dans la salle. (entrer) = Nữ hoàng bước vào phòng. | entra;entrit;entrut;entrèrent | Động từ -er, ngôi elle: -a.
+Les soldats ___ toute la nuit. (marcher) = Những người lính đi bộ suốt đêm. | marchèrent;marchirent;marchurent;marchâmes | Động từ -er, ngôi ils: -èrent.
+Il ___ son travail à minuit. (finir) = Anh ấy hoàn thành công việc lúc nửa đêm. | finit;fina;finut;finirent | Động từ -ir, ngôi il: -it.
+Nous ___ longtemps. (parler) = Chúng tôi nói chuyện rất lâu. | parlâmes;parlîmes;parlèrent;parlûmes | -er, ngôi nous: -âmes.
+Ils ___ la guerre. (perdre) = Họ thua trận. | perdirent;perdèrent;perdurent;perdîmes | -re có quy tắc: perdirent.
+« Elles allèrent » est une forme du verbe ___. = Đây là dạng của động từ nào? | aller;allumer;avoir;aimer | aller chia như động từ -er ở passé simple.
+Elle ___ la lettre à son frère. (rendre) = Cô ấy trả lá thư cho anh trai. | rendit;renda;rendut;rendirent | rendre: il rendit.
+Le héros ___ partir seul. (vouloir) = Người anh hùng muốn đi một mình. | voulut;voulit;voula;voulurent | vouloir thuộc nhóm -us.
+À l'oral, « il mangea » devient « il ___ ». = Khi nói, "il mangea" được thay bằng gì? | a mangé;mangeait;mangera;avait mangé | Trong văn nói, passé composé thay passé simple.
+Il ___ la porte et sortit. (fermer) = Anh ấy đóng cửa rồi đi ra. | >ferma | -er, ngôi il: ferma.
+Les enfants ___ leur repas. (finir) = Bọn trẻ ăn xong bữa. | >finirent | -ir, ngôi ils: finirent.
+~Le train arriva à l'aube. = Tàu đến lúc rạng đông.
+`],
+[5,'ps-irreg','Le passé simple irrégulier','Passé simple: động từ bất quy tắc',`
+|| Động từ | il / elle | ils / elles
+| être | fut | furent
+| avoir | eut | eurent
+| faire | fit | firent
+| venir, tenir | vint, tint | vinrent, tinrent
+| voir | vit | virent
+| dire | dit | dirent
+| prendre | prit | prirent
+| mettre | mit | mirent
+| pouvoir | put | purent
+| savoir | sut | surent
+| lire | lut | lurent
+| naître, mourir | naquit, mourut | naquirent, moururent
+# Theo nhóm đuôi
+|| Đuôi nguyên thể | Ví dụ
+| -indre | peindre → il peignit
+| -frir, -vrir | offrir → il offrit, ouvrir → il ouvrit
+| -uire | conduire → il conduisit
+| -attre | combattre → il combattit
+> Napoléon naquit en Corse et mourut à Sainte-Hélène. = Napoléon sinh ở Corse và mất ở Sainte-Hélène.
+! Dễ nhầm: il **fut** (être) với il **fit** (faire); il **vit** vừa là voir ở passé simple, vừa là vivre ở présent.
+! il **eut**, il **fut** không có dấu mũ. Có dấu mũ (eût, fût) là subjonctif imparfait.
+`,`
+« Il fut roi pendant dix ans. » Fut vient du verbe ___. = "fut" là của động từ nào? | être;faire;fuir;avoir | il fut là être, il fit là faire.
+« Ils firent un long voyage. » Firent vient du verbe ___. = "firent" là của động từ nào? | faire;être;finir;fuir | ils firent là faire.
+Victor Hugo ___ en 1802. (naître) = Victor Hugo sinh năm 1802. | naquit;naît;nait;naissa | naître: il naquit.
+Elle ___ peur et s'enfuit. (avoir) = Cô ấy sợ và bỏ chạy. | eut;fut;a;eurent | avoir: elle eut.
+Les invités ___ en voiture. (venir) = Khách đến bằng xe hơi. | vinrent;venirent;venurent;virent | venir: ils vinrent. virent là của voir.
+Il ___ son chapeau et sortit. (prendre) = Ông ấy cầm mũ rồi đi ra. | prit;prenda;prena;prirent | prendre: il prit.
+Tout à coup, ils ___ une lumière. (voir) = Bỗng họ nhìn thấy một ánh sáng. | virent;vinrent;voirent;vurent | voir: ils virent.
+L'artiste ___ ce portrait en 1880. (peindre) = Hoạ sĩ vẽ bức chân dung này năm 1880. | peignit;peinda;peint;peindit | -indre: -ignit.
+Elle ___ la fenêtre. (ouvrir) = Cô ấy mở cửa sổ. | ouvrit;ouvra;ouvrut;ouvert | ouvrir: elle ouvrit.
+Il ne ___ pas répondre. (pouvoir) = Anh ấy đã không thể trả lời. | put;pouva;pouvit;purent | pouvoir: il put.
+« Au revoir », ___-il. (dire) = "Tạm biệt", anh ấy nói. | >dit | dire: il dit.
+Le peintre ___ en 1903. (mourir) = Hoạ sĩ mất năm 1903. | >mourut | mourir: il mourut.
+~Ils prirent la route du sud. = Họ lên đường về phía nam.
+`],
+[5,'temps-passe','Passé composé, imparfait, plus-que-parfait','Chọn đúng thì quá khứ',`
+|| Thì | Dùng cho
+| passé composé | hành động đã xong, sự việc xảy ra, phản ứng tức thời
+| imparfait | bối cảnh, miêu tả, trạng thái, thói quen, việc đang diễn ra
+| plus-que-parfait | việc đã xong trước một việc khác trong quá khứ
+> Il pleuvait quand nous sommes sortis. = Trời đang mưa khi chúng tôi ra ngoài.
+> Chaque été, nous campions au bord du lac. = Mỗi mùa hè, chúng tôi cắm trại bên hồ.
+> Quand la police est arrivée, le voleur avait disparu. = Khi cảnh sát đến, tên trộm đã biến mất.
+# Trạng thái hay phản ứng?
+> J'avais peur du noir. = Tôi (vốn) sợ bóng tối.
+> J'ai eu peur quand la porte a claqué. = Tôi giật mình sợ khi cửa đóng sầm.
+! Plus-que-parfait: **avoir / être ở imparfait + participe passé**: j'avais mangé, j'étais parti(e).
+! Từ gợi ý: **chaque jour, d'habitude** → imparfait. **soudain, un jour, tout à coup** → passé composé. **déjà, la veille** → thường là plus-que-parfait.
+`,`
+Quand j'étais petit, je ___ du piano tous les jours. = Hồi nhỏ, ngày nào tôi cũng chơi piano. | jouais;ai joué;avais joué;jouai | Thói quen: imparfait.
+Soudain, le téléphone ___. = Bỗng điện thoại reo. | a sonné;sonnait;avait sonné;sonne | soudain: sự việc xảy ra, passé composé.
+Quand je suis arrivé à la gare, le train ___ déjà parti. = Khi tôi đến ga, tàu đã chạy rồi. | était;est;a;avait | Việc xảy ra trước: plus-que-parfait. partir dùng être.
+Je lisais quand tu m'___. = Tôi đang đọc thì bạn gọi. | as appelé;appelais;avais appelé;appelles | Việc cắt ngang: passé composé.
+Ce jour-là, il ___ très beau. = Hôm đó trời rất đẹp. | faisait;avait fait;fera;fasse | Miêu tả bối cảnh: imparfait.
+Elle m'a montré les photos qu'elle ___ la veille. = Cô ấy cho tôi xem ảnh cô ấy chụp hôm trước. | avait prises;prenait;prend;a pris | Trước lúc cho xem: plus-que-parfait.
+Quand la bombe a explosé, tout le monde ___ peur. = Khi bom nổ, mọi người đều hoảng sợ. | a eu;avait;avait eu;a | Phản ứng tức thời: passé composé.
+Pendant que je cuisinais, il ___ la table. = Trong khi tôi nấu, anh ấy dọn bàn. | mettait;avait mis;met;mettra | Hai việc song song: imparfait.
+Il n'avait plus faim parce qu'il ___ déjà dîné. = Anh ấy không đói nữa vì đã ăn tối rồi. | avait;a;était;aurait | Việc trước đó: avait dîné.
+À cette époque, nous ___ à Huế. (habiter) = Hồi đó chúng tôi sống ở Huế. | >habitions | Hoàn cảnh quá khứ: imparfait, nous -ions.
+Un jour, elle ___ de quitter son travail. (décider) = Một hôm, cô ấy quyết định nghỉ việc. | a décidé;décidait;avait décidé;décide | un jour: sự việc, passé composé.
+~Il dormait quand je suis rentré. = Anh ấy đang ngủ khi tôi về. | quand je suis rentré il dormait
+`],
+[5,'opposition','L’opposition','Đối lập: alors que, contrairement à, au lieu de…',`
+Đối lập là đặt hai sự việc khác nhau cạnh nhau, không cái nào cản cái nào.
+|| Cấu trúc | Theo sau là
+| alors que, tandis que | indicatif
+| contrairement à, à l'opposé de | danh từ, đại từ nhấn mạnh
+| contrairement à ce que / ce qui | mệnh đề
+| au lieu de | infinitif, danh từ
+| par contre, en revanche, au contraire, à l'inverse | câu độc lập
+> Mon père adore cuisiner, alors que ma mère déteste ça. = Bố tôi mê nấu ăn, trong khi mẹ tôi ghét.
+> Contrairement à toi, je me lève tôt. = Trái với bạn, tôi dậy sớm.
+> Au lieu de te plaindre, aide-moi ! = Thay vì than phiền, giúp tôi đi!
+! **contrairement à ce que** + chủ ngữ + động từ; **contrairement à ce qui** + động từ: contrairement à ce qui était prévu.
+! **au contraire** phủ nhận điều vừa nói: "Tu es triste ? – Au contraire, je suis ravi !". So sánh hai người thì dùng **en revanche**.
+`,`
+Elle est très sportive, alors ___ son mari ne bouge jamais. = Cô ấy rất thể thao, trong khi chồng cô ấy chẳng vận động. | que;de;où;quand | alors que + indicatif.
+Contrairement ___ son frère, Ali aime l'école. = Trái với anh trai, Ali thích đi học. | à;de;que;avec | contrairement à + danh từ.
+Contrairement à ce ___ tu crois, ce n'est pas facile. = Trái với điều bạn nghĩ, việc này không dễ. | que;qui;dont;où | tu là chủ ngữ của crois nên dùng ce que.
+Contrairement à ce ___ est écrit, le musée est ouvert. = Trái với những gì ghi ở đây, bảo tàng mở cửa. | qui;que;dont;quoi | ce qui làm chủ ngữ của est écrit.
+Au ___ de dormir, il joue en ligne. = Thay vì ngủ, nó chơi game. | lieu;place;contraire;sein | au lieu de + infinitif.
+Tu t'ennuies ? – Au ___, je m'amuse beaucoup ! = Bạn chán à? – Trái lại, tôi vui lắm! | contraire;lieu;revanche;inverse de | au contraire phủ nhận ý vừa nêu.
+Il est mauvais en maths ; en ___, il est excellent en musique. = Nó kém toán; bù lại, nó rất giỏi nhạc. | revanche;contre;contraire;inverse | en revanche. Với contre phải là par contre.
+Le sud est sec, ___ que le nord est humide. = Miền nam khô, trong khi miền bắc ẩm. | tandis;bien;pour;afin | tandis que: trong khi.
+À l'___ de sa sœur, elle est très bavarde. = Trái ngược với chị, cô ấy rất hay nói. | opposé;contraire;revanche;lieu | à l'opposé de. Cũng có thể nói au contraire de.
+Contrairement à ___, il ne ment jamais. = Trái với họ, anh ấy không bao giờ nói dối. | eux;ils;les;leur | Sau giới từ dùng đại từ nhấn mạnh.
+~Au lieu de prendre la voiture, il marche. = Thay vì đi ô tô, anh ấy đi bộ. | il marche au lieu de prendre la voiture
+`],
+[5,'concession','La concession','Nhượng bộ: bien que, malgré, avoir beau…',`
+Nhượng bộ là khi kết quả trái với điều ta mong đợi.
+|| Cấu trúc | Theo sau là
+| même si | indicatif
+| bien que, quoique, encore que | subjonctif
+| malgré, en dépit de | danh từ
+| avoir beau | infinitif
+| ça n'empêche pas que, il n'empêche que | thường là indicatif
+| mais, pourtant, cependant, néanmoins, toutefois | câu độc lập
+| quand même, tout de même, malgré tout | đứng sau động từ chia
+> Bien qu'il soit riche, il vit simplement. = Dù giàu, ông ấy sống giản dị.
+> Malgré son âge, elle court tous les matins. = Dù lớn tuổi, bà ấy sáng nào cũng chạy bộ.
+> J'ai beau chercher, je ne trouve pas mes lunettes. = Tôi tìm mãi mà không thấy kính.
+! **avoir beau** không cần thêm mais, và luôn đứng ở mệnh đề đầu.
+! Vị trí: il est venu **quand même**, hoặc il est **quand même** venu. **quand même** hay dùng khi nói, **tout de même** trang trọng hơn.
+`,`
+Bien qu'elle ___ fatiguée, elle continue. = Dù mệt, cô ấy vẫn tiếp tục. | soit;est;sera;serait | bien que đi với subjonctif.
+Même s'il ___ froid, les enfants jouent dehors. = Dù trời lạnh, bọn trẻ vẫn chơi ngoài trời. | fait;fasse;faire;ait fait | même si đi với indicatif.
+___ la grève, les trains circulent. = Dù có đình công, tàu vẫn chạy. | Malgré;Bien que;Même si;Quoique | malgré + danh từ.
+En ___ de ses efforts, il a échoué. = Mặc dù cố gắng, anh ấy vẫn thất bại. | dépit;malgré;cause;lieu | en dépit de + danh từ.
+Il a ___ courir, il est toujours en retard. = Anh ấy có chạy mấy thì cũng trễ. | beau;bien;bon;même | avoir beau + infinitif.
+Quoique nous ___ peu d'argent, nous sommes heureux. = Dù có ít tiền, chúng tôi vẫn hạnh phúc. | ayons;avons;aurons;aurions | quoique đi với subjonctif.
+Il pleuvait, mais nous sommes ___ même sortis. = Trời mưa nhưng chúng tôi vẫn ra ngoài. | quand;tout de;malgré;bien | quand même: vẫn, dù sao.
+Tu es fâché, il n'___ que tu dois t'excuser. = Bạn giận, nhưng dù sao bạn vẫn phải xin lỗi. | empêche;empêchera pas;est;arrive | il n'empêche que: dù vậy thì.
+J'ai beau lui ___, il n'écoute pas. (expliquer) = Tôi có giải thích mấy anh ta cũng không nghe. | >expliquer | avoir beau + infinitif.
+Bien que tu ___ raison, reste calme. (avoir) = Dù bạn đúng, hãy bình tĩnh. | >aies | Subjonctif của avoir: que tu aies.
+Le film est long ; ___, il n'est jamais ennuyeux. = Phim dài; tuy vậy nó không hề chán. | néanmoins;donc;en effet;par conséquent | néanmoins: tuy nhiên.
+~Malgré la pluie, nous avons bien mangé dehors. = Dù trời mưa, chúng tôi vẫn ăn ngon lành ngoài trời. | nous avons bien mangé dehors malgré la pluie
+`],
+[6,'lieu-pos','Exprimer le lieu : la position','Chỉ vị trí: giữa, trong, ngoài, trên, dưới…',`
+|| Vị trí | Giới từ
+| ở giữa, trung tâm | au centre de, au milieu de, au cœur de
+| bên trong | dans, à l'intérieur de
+| bên ngoài | hors de, en dehors de, à l'extérieur de
+| vùng ven | à la périphérie de
+| trên | sur (chạm), au-dessus de (phía trên), en haut de, au sommet de (đỉnh)
+| dưới | sous, au-dessous de, en dessous de, en bas de
+| trước | devant, à l'avant de, en face de (đối diện)
+| sau | derrière, à l'arrière de
+> La statue se trouve au milieu de la place. = Bức tượng nằm giữa quảng trường.
+> L'avion vole au-dessus des nuages. = Máy bay bay phía trên mây.
+> La pharmacie est en face de l'école. = Nhà thuốc đối diện trường học.
+! de + le thành **du**, de + les thành **des**: au milieu **du** parc, en face **des** magasins.
+! **sur** có tiếp xúc bề mặt, **au-dessus de** thì không: le livre est sur la table, la lampe est au-dessus de la table.
+! **à l'avant / à l'arrière de** nói về phần của xe, tàu: à l'arrière de la voiture (ghế sau), khác **derrière la voiture** (phía sau xe).
+`,`
+La fontaine est au milieu ___ jardin. = Đài phun nước ở giữa vườn. | du;de le;de la;au | de + le thành du.
+La lampe est accrochée au-___ de la table. = Đèn treo phía trên bàn. | dessus;dessous;sur;haut | Phía trên, không chạm: au-dessus de.
+Le chat dort ___ le lit, à l'abri des regards. = Con mèo ngủ dưới gầm giường, khuất tầm mắt. | sous;sur;au-dessous;dessous | sous + danh từ. dessous không đi trực tiếp với danh từ.
+Nous sommes arrivés au ___ de la montagne : quelle vue ! = Chúng tôi đã lên tới đỉnh núi: cảnh đẹp quá! | sommet;fond;bas;milieu | au sommet de: trên đỉnh.
+L'usine se trouve à la ___ de la ville. = Nhà máy nằm ở vùng ven thành phố. | périphérie;centre;sommet;milieu | à la périphérie de.
+La banque est en ___ de la gare, de l'autre côté de la rue. = Ngân hàng đối diện nhà ga, bên kia đường. | face;avant;arrière;milieu | en face de: đối diện.
+Les enfants sont assis à l'___ de la voiture, pas devant. = Bọn trẻ ngồi ghế sau xe, không ngồi trước. | arrière;derrière;avant;extérieur | à l'arrière de: phần sau của xe.
+Il est interdit de fumer à l'___ du restaurant ; sortez. = Cấm hút thuốc bên trong nhà hàng; mời ra ngoài. | intérieur;extérieur;arrière;avant | à l'intérieur de: bên trong.
+Ils habitent ___ dehors de la ville. = Họ sống ngoài thành phố. | en;à;dans;hors | en dehors de.
+La forêt est ___ le château : on ne la voit pas depuis l'entrée. = Khu rừng ở sau lâu đài: từ cổng không thấy. | derrière;devant;sur;arrière | derrière + danh từ.
+~Le musée est au cœur de la vieille ville. = Bảo tàng nằm ngay giữa khu phố cổ.
+`],
+[6,'lieu-dist','Exprimer le lieu : distance et passage','Gần, xa, điểm đến, đi qua',`
+|| Ý | Giới từ
+| gần | près de, à côté de, à proximité de, du côté de, auprès de, dans les environs / alentours de
+| xa | loin de
+| vượt quá, bên kia | au-delà de
+| khoảng giữa hai nơi | entre… et…, de… à…, jusqu'à
+| điểm đến, hướng | à, pour, vers
+| đi qua | par, à travers
+> Le village se trouve à proximité d'un lac. = Ngôi làng nằm gần một cái hồ.
+> Le sentier passe à travers la forêt. = Con đường mòn xuyên qua rừng.
+> Au-delà de cette rivière, c'est l'Espagne. = Bên kia con sông này là Tây Ban Nha.
+! **auprès de** thường dùng với người: rester auprès d'un malade. Với nơi chốn dùng **près de**.
+! **partir pour** Paris (lên đường đi Paris), **aller vers** le nord (về hướng bắc), **passer par** Lyon (đi ngang qua Lyon).
+! **du côté de** là "quanh vùng, về phía", không chính xác bằng **à côté de** (ngay bên cạnh).
+`,`
+Pour aller à Nice, nous passons ___ Lyon. = Để đến Nice, chúng tôi đi ngang qua Lyon. | par;pour;vers;à travers de | passer par + nơi đi qua.
+Ils sont partis ___ le Canada hier. = Hôm qua họ đã lên đường đi Canada. | pour;par;chez;entre | partir pour + điểm đến.
+La gare est ___ la poste et l'hôtel. = Nhà ga nằm giữa bưu điện và khách sạn. | entre;vers;jusqu'à;au-delà | entre… et…
+Continuez ___ carrefour, puis tournez à droite. = Đi đến tận ngã tư rồi rẽ phải. | jusqu'au;jusque le;entre le;au-delà | jusqu'à + le thành jusqu'au.
+Le soleil se couche, le bateau se dirige ___ l'ouest. = Mặt trời lặn, con tàu tiến về phía tây. | vers;par;entre;auprès de | se diriger vers.
+On voit la lumière à ___ les rideaux. = Ta thấy ánh sáng xuyên qua rèm. | travers;côté;proximité;travers de | à travers + danh từ, không có de.
+L'infirmière est restée ___ du malade toute la nuit. = Y tá ở bên người bệnh suốt đêm. | auprès;au-delà;loin;entre | auprès de + người.
+L'hôtel se trouve à ___ de la plage : trois minutes à pied. = Khách sạn gần bãi biển: đi bộ ba phút. | proximité;loin;travers;delà | à proximité de.
+Au-___ de 2 000 mètres, il n'y a plus d'arbres. = Trên 2.000 mét không còn cây nữa. | delà;dessous;côté;près | au-delà de: vượt quá.
+Il y a de beaux villages dans les ___ de la ville. = Quanh thành phố có nhiều làng đẹp. | environs;côtés;proximités;milieux | dans les environs de.
+C'est trop ___ de chez moi : deux heures de bus ! = Xa nhà tôi quá: hai tiếng xe buýt! | loin;près;au-delà;proche | loin de: xa.
+~Le chemin passe à travers les champs. = Con đường đi xuyên qua cánh đồng.
+`],
+[6,'comp-ress','Nuancer une comparaison : ressemblance et différence','Giống nhau và khác nhau',`
+# Giống nhau
+|| Cấu trúc | Ví dụ
+| comme + nom / mệnh đề | Il parle comme un professeur.
+| ressembler à + nom | Elle ressemble à sa tante.
+| être égal à / pareil à + nom | Ton sac est pareil au mien.
+# Khác nhau
+|| Cấu trúc | Ví dụ
+| un(e) autre + nom + que | J'ai une autre idée que toi.
+| autrement que | Elle pense autrement que moi.
+| plutôt que | Il est timide plutôt que froid.
+| n'avoir rien à voir avec | Ça n'a rien à voir avec toi.
+> Ce bruit ressemble à un cri. = Tiếng động này giống tiếng la.
+> Mon ancien quartier n'a rien à voir avec celui-ci. = Khu cũ của tôi khác hẳn khu này.
+! **comme tout** sau tính từ nghĩa là "vô cùng": c'est facile comme tout (dễ ợt), không phải "như mọi cái khác".
+! ressembler luôn có **à**: ressembler **à** quelqu'un, il **lui** ressemble.
+`,`
+Tu ressembles beaucoup ___ ta mère. = Bạn giống mẹ lắm. | à;de;comme;avec | ressembler à.
+Il nage ___ un poisson. = Anh ấy bơi như cá. | comme;que;tel;pareil | comme + danh từ.
+Ce problème n'a rien à ___ avec le prix. = Vấn đề này không liên quan gì đến giá. | voir;faire;dire;être | n'avoir rien à voir avec.
+Ta robe est pareille ___ la mienne ! = Váy bạn giống hệt váy tôi! | à;que;comme;de | pareil à. "pareil que" chỉ là văn nói suồng sã.
+Je voudrais une autre couleur ___ celle-ci. = Tôi muốn một màu khác màu này. | que;de;à;comme | un autre… que.
+Il voit les choses ___ que nous. = Anh ấy nhìn nhận mọi việc khác chúng tôi. | autrement;autre;différent;pareil | Bổ nghĩa cho động từ: autrement que.
+Mon frère, je ___ ressemble un peu. = Anh trai tôi, tôi hơi giống anh ấy. | lui;le;en;y | ressembler à quelqu'un nên dùng lui.
+Cet exercice est facile ___ tout ! = Bài này dễ ợt! | comme;que;de;à | comme tout: vô cùng.
+Prenons le train ___ que l'avion. = Mình đi tàu thay vì máy bay nhé. | plutôt;plus tôt;autre;comme | plutôt que: thay vì. plus tôt là "sớm hơn".
+Trois plus deux est égal ___ cinq. = Ba cộng hai bằng năm. | à;de;que;comme | être égal à.
+~Cette histoire n'a rien à voir avec moi. = Chuyện này không liên quan gì đến tôi.
+`],
+[6,'comp-insist','Nuancer une comparaison : insister, progresser','Hơn nhiều, cũng như, ngày càng',`
+|| Ý | Với tính từ | Với danh từ | Với động từ
+| hơn nhiều | bien / beaucoup plus + adj | beaucoup plus de + nom | verbe + bien plus
+| không kém | tout aussi + adj | tout autant de + nom | verbe + tout autant
+| ngày càng nhiều | de plus en plus + adj | de plus en plus de + nom | verbe + de plus en plus
+| ngày càng ít | de moins en moins + adj | de moins en moins de + nom | verbe + de moins en moins
+> Ce quartier est bien plus calme que le mien. = Khu này yên tĩnh hơn hẳn khu tôi.
+> Elle gagne tout autant que lui. = Cô ấy kiếm được không kém anh ấy.
+> Il y a de moins en moins de neige. = Tuyết ngày càng ít.
+! **aussi** đi với tính từ, **autant** đi với động từ, **autant de** đi với danh từ.
+! Không nói "beaucoup meilleur": dùng **bien meilleur**.
+`,`
+Ce vélo est ___ plus léger que l'autre. = Xe đạp này nhẹ hơn hẳn chiếc kia. | bien;très;tout;tant | bien plus + tính từ.
+Le second film est tout ___ drôle que le premier. = Phim thứ hai cũng hài không kém phim đầu. | aussi;autant;autant de;plus | Với tính từ: tout aussi.
+J'aime le thé tout ___ que le café. = Tôi thích trà không kém gì cà phê. | autant;aussi;autant de;même | Với động từ: tout autant.
+Il y a beaucoup plus ___ touristes en août. = Tháng tám có nhiều khách du lịch hơn hẳn. | de;des;que;les | beaucoup plus de + danh từ.
+Les jours sont de plus ___ plus courts. = Ngày càng lúc càng ngắn. | en;de;que;et | de plus en plus.
+Les gens lisent de ___ en moins de journaux papier. = Người ta ngày càng ít đọc báo giấy. | moins;plus;peu;mieux | de moins en moins de.
+Ta recette est ___ meilleure que la mienne. = Công thức của bạn ngon hơn hẳn của tôi. | bien;très;beaucoup;plus | bien meilleur, không dùng beaucoup hay plus.
+Nous avons tout autant ___ problèmes qu'avant. = Chúng tôi vẫn nhiều vấn đề như trước. | de;des;que;les | tout autant de + danh từ.
+Depuis sa promotion, elle travaille ___ plus. = Từ khi được thăng chức, cô ấy làm việc nhiều hơn hẳn. | bien;très;tout;aussi | động từ + bien plus.
+Il fait de plus en plus ___ : prends un manteau. = Trời ngày càng lạnh: mang áo khoác đi. | froid;de froid;le froid;du froid | faire froid: froid đi thẳng sau de plus en plus.
+~Je dors de moins en moins bien. = Tôi ngủ ngày càng kém.
+`],
+[7,'indef-qte','Les indéfinis : la quantité','Từ bất định chỉ số lượng: plusieurs, certains, divers…',`
+|| Từ | Nghĩa | Lưu ý
+| quelques | một vài | luôn số nhiều
+| plusieurs | nhiều, vài (hơn hai) | không đổi theo giống
+| certains / certaines | một số | không có de
+| divers / diverses | nhiều loại | đứng trước danh từ
+| différents / différentes | nhiều… khác nhau | đứng trước danh từ
+| maints / maintes | rất nhiều | văn viết: maintes fois
+| plus d'un / plus d'une | hơn một | động từ chia số ít
+> Certaines plantes poussent sans eau. = Một số loài cây mọc không cần nước.
+> Plus d'un élève a raté l'examen. = Không ít học sinh đã trượt.
+# Vị trí làm đổi nghĩa
+|| Trước danh từ | Sau danh từ
+| différentes solutions (nhiều giải pháp) | des solutions différentes (giải pháp khác nhau)
+| certaines preuves (một số bằng chứng) | des preuves certaines (bằng chứng chắc chắn)
+! **quelques** nhấn mạnh số ít, **plusieurs** nhấn mạnh là không chỉ một.
+! plusieurs không thêm e: plusieurs villes.
+`,`
+Il a lu ce roman ___ fois, au moins cinq. = Anh ấy đã đọc tiểu thuyết này nhiều lần, ít nhất năm lần. | plusieurs;plusieures;certaines de;quelque | plusieurs không đổi theo giống.
+___ personnes sont allergiques au lait. = Một số người dị ứng sữa. | Certaines;Certains;Certaine;Certaines de | personnes là giống cái số nhiều.
+Plus d'un touriste ___ perdu ici. = Không ít du khách đã bị lạc ở đây. | s'est;se sont;sont;ont | plus d'un: động từ chia số ít.
+Il ne reste que ___ places, dépêchez-vous ! = Chỉ còn vài chỗ, nhanh lên! | quelques;plusieurs de;maintes de;quelque | Nhấn mạnh số ít: quelques.
+Nous avons essayé ___ méthodes. = Chúng tôi đã thử nhiều phương pháp. | différentes;différents;différente;différentes de | méthodes là giống cái số nhiều. Đứng trước danh từ nghĩa là "nhiều".
+Je te l'ai répété ___ fois ! = Tôi đã nhắc bạn không biết bao nhiêu lần! (văn viết) | maintes;maints;mainte;maintes de | fois là giống cái: maintes fois.
+Pour ___ raisons, il a quitté la ville. = Vì nhiều lý do, anh ấy rời thành phố. | diverses;divers;diverse;diverses de | raisons là giống cái số nhiều.
+« Des preuves certaines » veut dire des preuves ___. = "Des preuves certaines" nghĩa là bằng chứng thế nào? | sûres;peu nombreuses;inconnues;fausses | certain đứng sau danh từ: chắc chắn.
+Plus d'___ région manque de médecins. = Không ít vùng thiếu bác sĩ. | une;un;des;unes | région là giống cái.
+___ étudiants travaillent le soir, d'autres non. = Một số sinh viên làm việc buổi tối, số khác thì không. | Certains;Certaines;Certain;Plusieurs de | certains… d'autres.
+~Quelques amis sont venus me voir. = Vài người bạn đã đến thăm tôi.
+`],
+[7,'indef-ident','Les indéfinis : identité, ressemblance, différence','Certain, n’importe quel, même, tel, autre…',`
+|| Từ | Nghĩa | Ví dụ
+| un certain / une certaine | một… nào đó | un certain Paul
+| n'importe quel(le)(s) | bất cứ… nào | à n'importe quelle heure
+| quelconque | nào đó, bất kỳ | un prétexte quelconque
+| quel(le)(s) que soit / soient | dù… là gì | quelle que soit ta décision
+| le / la même, les mêmes | cùng một | le même jour
+| un tel / une telle, de tel(le)s | như vậy | une telle chance
+| autre(s) | khác | une autre fois, d'autres idées
+| je ne sais quel, on ne sait quel, Dieu sait quel | không biết… nào | pour je ne sais quelle raison
+> Quels que soient tes problèmes, je suis là. = Dù bạn gặp chuyện gì, tôi vẫn ở đây.
+> Je n'ai jamais vu une telle foule. = Tôi chưa từng thấy đám đông như vậy.
+! **quel que** viết rời, quel hợp với danh từ đứng sau être: quelle que soit **la raison**. Động từ ở subjonctif.
+! **autre chose** luôn số ít và không có mạo từ: je voudrais autre chose.
+! **quelconque** thường đứng sau danh từ. "un film très quelconque" nghĩa là phim tầm thường.
+`,`
+Tu peux venir à n'importe ___ heure. = Bạn đến giờ nào cũng được. | quelle;quel;que;laquelle | heure là giống cái: quelle.
+___ que soit ton choix, je te soutiendrai. = Dù bạn chọn gì, tôi cũng ủng hộ. | Quel;Quelle;Quelque;Quels | choix là giống đực số ít, quel que viết rời.
+Quelles que ___ les conditions, il court. = Dù điều kiện thế nào, anh ấy vẫn chạy. | soient;soit;sont;seront | conditions là số nhiều, động từ ở subjonctif.
+Nous sommes nés le ___ jour. = Chúng tôi sinh cùng một ngày. | même;tel;pareil;autre même | le même jour: cùng một ngày.
+Je n'ai jamais entendu une ___ histoire ! = Tôi chưa từng nghe chuyện nào như vậy! | telle;tel;telles;même que | histoire là giống cái: une telle.
+Ce plat ne me plaît pas, je prendrai ___ chose. = Món này tôi không thích, tôi sẽ lấy món khác. | autre;une autre;d'autres;l'autre | autre chose không có mạo từ.
+Un ___ Marc a appelé pour toi. = Một anh Marc nào đó đã gọi cho bạn. | certain;quelconque;tel que;même | un certain + tên người: người mình không quen.
+Il a trouvé une excuse ___ pour partir. = Anh ta tìm đại một cái cớ để về. | quelconque;quelconques;quelque;n'importe | quelconque đứng sau danh từ, excuse số ít.
+Elle est fâchée pour je ne sais ___ raison. = Cô ấy giận vì lý do gì tôi chẳng biết. | quelle;quel;que;laquelle | raison là giống cái: quelle.
+Elles portent toujours les ___ chaussures. = Các cô ấy lúc nào cũng mang giày giống nhau. | mêmes;même;telles;autre | chaussures là số nhiều: mêmes.
+~Quelle que soit la météo, nous partirons. = Dù thời tiết thế nào, chúng tôi vẫn đi. | nous partirons quelle que soit la météo
+`],
+[7,'qqch-de','Quelque chose de, rien de, quelqu’un de…','Quelque chose de + tính từ',`
+Sau **quelque chose, rien, quelqu'un, personne**, tính từ phải có **de** và luôn ở **giống đực số ít**.
+|| Cấu trúc | Ví dụ
+| quelque chose de + adj | quelque chose de nouveau
+| rien de + adj | rien de grave
+| quelqu'un de + adj | quelqu'un de gentil
+| personne de + adj | personne de blessé
+| quoi de + adj | Quoi de neuf ?
+> J'ai lu quelque chose d'étonnant ce matin. = Sáng nay tôi đọc được một chuyện lạ.
+> Ma voisine est quelqu'un de très discret. = Bà hàng xóm của tôi là người rất kín đáo.
+! Trạng từ đứng giữa de và tính từ: rien de **vraiment** utile.
+! Dù nói về phụ nữ vẫn dùng giống đực: Anna est quelqu'un de **généreux**.
+! Có rien, personne làm bổ ngữ thì vẫn cần **ne**: je **n'**ai rien vu de beau.
+`,`
+Je cherche quelque chose ___ original pour son anniversaire. = Tôi tìm món gì đó độc đáo cho sinh nhật anh ấy. | d';un;à;qui | quelque chose de + tính từ.
+Julie est quelqu'un de très ___. = Julie là người rất nghiêm túc. | sérieux;sérieuse;sérieuses;sérieusement | Luôn giống đực số ít, dù nói về phụ nữ.
+Rassure-toi, il n'y a rien ___ grave. = Yên tâm, không có gì nghiêm trọng. | de;du;à;des | rien de + tính từ.
+Je n'ai rencontré personne ___ intéressant. = Tôi không gặp ai thú vị cả. | d';que;un;à | personne de + tính từ.
+Salut ! Quoi de ___ ? = Chào! Có gì mới không? | neuf;neuve;nouvelle;neufs | quoi de neuf: câu hỏi thăm thân mật.
+Il m'a dit quelque chose de vraiment ___. = Anh ấy nói với tôi một chuyện thật sự lạ. | étrange;étranges;étrangement;étrangère | Trạng từ vraiment + tính từ giống đực số ít.
+Tu as acheté quelque chose de ___ ? (beau) = Bạn có mua được gì đẹp không? | >beau | Giữ giống đực số ít: beau.
+Je ___ connais personne d'aussi patient. = Tôi không biết ai kiên nhẫn như vậy. | ne;en;y;me | personne đi với ne.
+C'est quelqu'un ___ important dans cette ville. = Đó là một người quan trọng ở thành phố này. | d';un;à;l' | quelqu'un de + tính từ.
+On n'a rien trouvé de ___ cher. = Chúng tôi chẳng tìm được cái nào rẻ hơn. | moins;moindre;peu de;petit | Trạng từ moins đứng trước tính từ cher.
+~Il y a quelque chose de bizarre ici. = Ở đây có gì đó kỳ lạ. | ici il y a quelque chose de bizarre
+`],
+[7,'nom-suffixes','La nominalisation : former le nom','Biến động từ thành danh từ',`
+|| Hậu tố | Giống | Ví dụ
+| -tion, -sion | cái | déclarer → la déclaration
+| -ade | cái | glisser → la glissade
+| -ure | cái | ouvrir → l'ouverture
+| -ment | đực | changer → le changement
+| -age | đực | démarrer → le démarrage
+| dạng participe passé | thường là cái | entrer → l'entrée, prendre → la prise, sortir → la sortie
+| không hậu tố | tuỳ từ | arrêter → l'arrêt (m.), chuter → la chute
+> Le lancement de la fusée a eu lieu hier. = Vụ phóng tên lửa đã diễn ra hôm qua.
+# Từ đổi gốc
+mourir → **la mort**, partir → **le départ**, choisir → **le choix**, naître → **la naissance**.
+# Một động từ, hai danh từ
+|| Động từ | Danh từ
+| blanchir | le blanchiment (rửa tiền, tẩy trắng) / le blanchissage (giặt đồ)
+| abattre | l'abattement (sự suy sụp) / l'abattage (đốn cây, giết mổ)
+| arrêter | l'arrêt (sự dừng) / l'arrestation (sự bắt giữ)
+! Vài từ ngắn có -age không phải hậu tố thì là giống cái: la plage, la page, l'image, la cage.
+`,`
+déclarer → la ___ = tuyên bố → sự tuyên bố | déclaration;déclarage;déclarement;déclarure | Hậu tố -tion, giống cái.
+démarrer → le ___ = khởi động → sự khởi động | démarrage;démarration;démarrement;démarrure | Hậu tố -age, giống đực.
+payer → le ___ = trả tiền → sự thanh toán | paiement;payage;payation;payure | Hậu tố -ment, giống đực.
+mourir → la ___ = chết → cái chết | mort;mourance;mouration;morture | Từ đổi gốc: la mort.
+partir → le ___ = khởi hành → sự khởi hành | départ;partement;partage;partition | Từ đổi gốc: le départ. partage là của partager.
+___ augmentation des prix inquiète les ménages. = Sự tăng giá làm các hộ gia đình lo lắng. | L';Le;La;Les | augmentation là giống cái, bắt đầu bằng nguyên âm: l'.
+___ changement de programme est annoncé. = Một sự thay đổi chương trình được thông báo. | Un;Une;Des;La | -ment là giống đực.
+La police a procédé à l'___ du voleur. = Cảnh sát đã tiến hành bắt giữ tên trộm. | arrestation;arrêt;arrêté;arrêtement | Bắt giữ người: l'arrestation.
+Il est accusé de ___ d'argent. = Ông ta bị cáo buộc rửa tiền. | blanchiment;blanchissage;blancheur;blanchisserie | Rửa tiền: le blanchiment d'argent.
+fermer → la ___ = đóng → sự đóng cửa | >fermeture | Hậu tố -ure: la fermeture.
+naître → la ___ = sinh ra → sự ra đời | >naissance | naître → la naissance.
+arriver → l'___ = đến → sự đến nơi | >arrivée | Dạng participe passé giống cái: l'arrivée.
+~La construction du pont a duré deux ans. = Việc xây cầu kéo dài hai năm.
+`],
+[7,'nom-phrase','La nominalisation : transformer la phrase','Viết lại câu thành cụm danh từ, kiểu tít báo',`
+Khi danh từ hoá, câu ngắn hơn, khách quan hơn. Đây là cách viết tít báo và viết tóm tắt.
+|| Trong câu | Sau khi danh từ hoá
+| động từ | danh từ
+| chủ ngữ hoặc tân ngữ | de + danh từ
+| người thực hiện (khi đã có tân ngữ) | par + danh từ
+| trạng từ | tính từ
+> Le musée ouvre bientôt. = Bảo tàng sắp mở cửa.
+> Ouverture prochaine du musée. = Bảo tàng sắp mở cửa. (tít báo)
+> La ville achète deux écoles. = Thành phố mua hai trường học.
+> Achat de deux écoles par la ville. = Thành phố mua hai trường học. (tít báo)
+|| Trạng từ | Tính từ
+| publiquement | public, publique
+| rapidement | rapide
+| bientôt | prochain(e)
+| hier, aujourd'hui | giữ nguyên hoặc bỏ
+! Tính từ phải hợp giống với danh từ mới: baisser fortement → une **forte** baisse.
+! Trong tít báo thường bỏ mạo từ đầu câu.
+`,`
+Le prix baisse rapidement. → Baisse ___ du prix. = Giá giảm nhanh. | rapide;rapidement;vite;rapidité | Trạng từ rapidement thành tính từ rapide.
+Le président arrive à Rome. → ___ du président à Rome. = Tổng thống đến Rome. | Arrivée;Arrivage;Arrivé;Arriver | arriver → l'arrivée. arrivage là hàng mới về.
+Une équipe a découvert une grotte. → Découverte d'une grotte ___ une équipe. = Một nhóm đã phát hiện một hang động. | par;de;à;avec | Người thực hiện: par.
+La ministre parle publiquement. → Discours ___ de la ministre. = Bộ trưởng phát biểu công khai. | public;publique;publiquement;publics | discours là giống đực số ít: public.
+Le chômage augmente légèrement. → ___ augmentation du chômage. = Thất nghiệp tăng nhẹ. | Légère;Léger;Légèrement;Légères | augmentation là giống cái: légère.
+On construit un hôpital. → Construction ___ hôpital. = Người ta xây một bệnh viện. | d'un;par un;un;à un | Tân ngữ nối bằng de.
+Le magasin ferme définitivement. → ___ définitive du magasin. = Cửa hàng đóng cửa hẳn. | Fermeture;Fermage;Fermement;Fermée | fermer → la fermeture.
+Les élèves sont partis. → Départ ___ élèves. = Học sinh đã đi. | des;de les;par les;aux | de + les thành des.
+Le conseil a choisi un nouveau maire. → ___ d'un nouveau maire. = Hội đồng đã chọn thị trưởng mới. | Choix;Choisie;Choisissement;Choisi | choisir → le choix.
+On supprime la taxe. → ___ de la taxe. = Người ta bỏ thuế này. (supprimer) | >Suppression | supprimer → la suppression.
+~Lancement d'une nouvelle ligne de bus. = Khai trương một tuyến xe buýt mới.
+`],
+[8,'temporelles','Les propositions temporelles','Mệnh đề chỉ thời gian: avant que, dès que, après que…',`
+|| Quan hệ | Liên từ | Thức
+| Xảy ra trước | avant que, d'ici à ce que, en attendant que, jusqu'à ce que | subjonctif
+| Cùng lúc | quand, lorsque, pendant que, tandis que, alors que, au moment où, en même temps que, maintenant que | indicatif
+| Suốt thời gian | tant que (chừng nào còn) | indicatif
+| Tiến triển song song | à mesure que (càng… càng) | indicatif
+| Ngay khi | dès que, aussitôt que | indicatif
+| Xảy ra sau | après que, une fois que | indicatif
+> Rentrons avant qu'il ne fasse nuit. = Về thôi trước khi trời tối.
+> Reste ici jusqu'à ce que je revienne. = Ở đây đến khi tôi quay lại.
+> Dès que tu seras prêt, on partira. = Ngay khi bạn xong, mình sẽ đi.
+! **après que** + indicatif, dù nhiều người Pháp nói sai với subjonctif.
+! Nói về tương lai thì cả hai vế ở tương lai: quand tu **arriveras**, appelle-moi. Tiếng Pháp không dùng présent như tiếng Anh.
+! **avant que** hay kèm **ne** không mang nghĩa phủ định.
+`,`
+Range ta chambre avant que ta mère ne ___. = Dọn phòng đi trước khi mẹ con về. | rentre;rentrera;rentrerait;rentrait | avant que đi với subjonctif, ở đây viết giống présent.
+Nous resterons jusqu'à ce que le concert ___. (finir) = Chúng tôi sẽ ở lại đến khi buổi hoà nhạc kết thúc. | finisse;finit;finira;finirait | jusqu'à ce que đi với subjonctif.
+Après qu'il ___ parti, nous avons rangé. = Sau khi anh ấy đi, chúng tôi đã dọn dẹp. | est;soit;ait;sera | après que đi với indicatif.
+Dès que je ___ à la maison, je t'appellerai. = Ngay khi về tới nhà, tôi sẽ gọi bạn. | serai;suis;sois;étais | Vế chính ở tương lai nên dès que cũng ở tương lai.
+Il a téléphoné au moment ___ je sortais. = Anh ấy gọi đúng lúc tôi ra ngoài. | où;que;quand;dont | au moment où.
+___ que tu auras de la fièvre, tu resteras au lit. = Chừng nào còn sốt, con phải nằm nghỉ. | Tant;Avant;Pendant ce;Autant | tant que: chừng nào còn.
+À ___ que l'heure avance, elle devient nerveuse. = Thời gian càng trôi, cô ấy càng lo. | mesure;moment;temps;force | à mesure que.
+En ___ que le médecin arrive, allongez-vous. = Trong lúc chờ bác sĩ đến, bạn nằm xuống đi. | attendant;même temps;mesure;moment | en attendant que + subjonctif.
+Une ___ que tu connais la règle, c'est facile. = Một khi biết quy tắc rồi thì dễ. | fois;heure;suite;mesure | une fois que.
+Il chantait ___ que je conduisais. = Anh ấy hát trong khi tôi lái xe. | pendant;avant;jusqu'à ce;en attendant | Hai việc cùng lúc, indicatif: pendant que.
+D'ici à ce qu'il ___, on a le temps. (venir) = Từ giờ đến lúc anh ấy tới, mình còn thời gian. | >vienne | d'ici à ce que + subjonctif: qu'il vienne.
+~Il est parti avant que je puisse répondre. = Anh ấy đi trước khi tôi kịp trả lời.
+`],
+[8,'inf-passe','Avant de, après avoir, une fois + participe','Infinitif passé và cách nói gọn về thời gian',`
+Khi hai hành động có **cùng chủ ngữ**, dùng cấu trúc gọn:
+|| Cấu trúc | Nghĩa
+| avant de + infinitif | trước khi làm
+| après + infinitif passé | sau khi đã làm
+| une fois + participe passé | một khi đã xong
+# Infinitif passé
+**avoir / être (nguyên thể) + participe passé**
+|| Động từ | Infinitif passé
+| manger | avoir mangé
+| rentrer | être rentré(e)(s)
+| se lever | s'être levé(e)(s)
+> Après avoir dîné, ils ont joué aux cartes. = Sau khi ăn tối, họ chơi bài.
+> Après être descendue du train, elle a cherché un taxi. = Sau khi xuống tàu, cô ấy tìm taxi.
+> Une fois les valises faites, nous sommes partis. = Khi xếp xong vali, chúng tôi lên đường.
+! Với être, participe passé hợp với chủ ngữ: après être **arrivées**, elles…
+! Động từ phản thân đổi đại từ theo chủ ngữ: après **m'**être levé, je…
+! Không nói "après manger" khi viết. Khác chủ ngữ thì dùng avant que, après que.
+`,`
+Lave-toi les mains avant ___ manger. = Rửa tay trước khi ăn. | de;que;d'avoir;à | avant de + infinitif.
+Après ___ fini ses études, il a voyagé. = Sau khi học xong, anh ấy đi du lịch. | avoir;être;ayant;a | finir dùng avoir: après avoir fini.
+Après ___ rentrée chez elle, Sonia s'est reposée. = Sau khi về nhà, Sonia nghỉ ngơi. | être;avoir;étant;est | rentrer dùng être.
+Après s'être ___, elles ont pris un café. = Sau khi thức dậy, các cô ấy uống cà phê. (se lever) | levées;levés;levé;lever | Hợp với elles: levées.
+Une fois le film ___, tout le monde a applaudi. = Khi phim hết, mọi người vỗ tay. | terminé;terminer;termine;terminait | une fois + danh từ + participe passé.
+Une fois les courses ___, je suis rentré. = Mua sắm xong, tôi về nhà. | faites;fait;faits;faire | courses là giống cái số nhiều: faites.
+Après ___ être promené, je me suis endormi. = Sau khi đi dạo, tôi ngủ thiếp đi. | m';s';me suis;t' | Chủ ngữ là je: après m'être promené.
+Elle est partie sans ___ dit au revoir. = Cô ấy đi mà không chào tạm biệt. | avoir;être;ayant;a | sans + infinitif passé: chưa hề làm.
+Avant de ___, éteins la lumière. (sortir) = Trước khi ra ngoài, tắt đèn đi. | >sortir | avant de + infinitif présent.
+Après avoir ___ la lettre, il a pleuré. (lire) = Sau khi đọc lá thư, anh ấy khóc. | >lu | Participe passé của lire là lu.
+~Après avoir mangé, il est parti travailler. = Sau khi ăn, anh ấy đi làm. | il est parti travailler après avoir mangé
+`],
+[8,'relief-1','La mise en relief : c’est… qui, que','Nhấn mạnh với c’est… qui / que / dont',`
+|| Muốn nhấn mạnh | Cấu trúc | Ví dụ
+| chủ ngữ | c'est… qui | C'est Paul qui a gagné.
+| tân ngữ trực tiếp | c'est… que | C'est ce livre que je veux.
+| bổ ngữ có à, de, avec, pour… | c'est + giới từ… que | C'est à toi que je parle.
+| nơi chốn, thời gian, lý do… | c'est… que | C'est à Paris que je vais.
+> C'est moi qui ai préparé le repas. = Chính tôi đã nấu bữa ăn.
+> C'est de ce problème qu'il parle. = Chính vấn đề đó anh ấy đang nói đến.
+> C'est pour apprendre qu'il est venu. = Anh ấy đến là để học.
+# Với de: hai cách
+|| Cách 1: de ở trước | Cách 2: dont
+| C'est **de** ce livre **que** j'ai besoin. | C'est ce livre **dont** j'ai besoin.
+! Không dùng cả hai cùng lúc: "c'est de ce livre dont" lặp de hai lần, bài viết chuẩn nên tránh.
+! Động từ sau **qui** chia theo từ được nhấn mạnh: c'est **moi** qui **suis**, c'est **vous** qui **avez**.
+! Dùng đại từ nhấn mạnh sau c'est: c'est **lui**, ce sont **eux**.
+`,`
+C'est Nadia ___ a trouvé la solution. = Chính Nadia đã tìm ra giải pháp. | qui;que;dont;où | Nhấn mạnh chủ ngữ: qui.
+C'est ce tableau ___ je préfère. = Tôi thích nhất chính bức tranh này. | que;qui;dont;où | Nhấn mạnh tân ngữ trực tiếp: que.
+C'est moi qui ___ raison ! = Chính tôi mới đúng! | ai;a;as;ont | Sau moi qui, động từ chia theo je.
+C'est à Marie ___ je pense. = Người tôi nghĩ đến chính là Marie. | que;qui;dont;à qui | Đã có à ở trước nên dùng que.
+C'est de vacances ___ j'ai besoin ! = Thứ tôi cần chính là kỳ nghỉ! | que;dont;qui;de quoi | Đã có de ở trước nên dùng que.
+C'est l'outil ___ je me sers tous les jours. = Đây chính là dụng cụ tôi dùng mỗi ngày. | dont;que;qui;auquel | se servir de, và trước outil không có de nên dùng dont.
+C'est vous qui ___ choisi cet hôtel. = Chính các bạn đã chọn khách sạn này. | avez;a;ont;êtes | Chia theo vous.
+C'est à Lyon ___ nous nous sommes rencontrés. = Chính ở Lyon chúng tôi đã gặp nhau. | que;qui;dont;laquelle | Nhấn mạnh nơi chốn có giới từ: c'est à… que.
+C'est ___ qui ont cassé la vitre. = Chính bọn họ đã làm vỡ kính. | eux;ils;les;leur | Dùng đại từ nhấn mạnh sau c'est.
+C'est à cause de la neige ___ l'avion est en retard. = Chính vì tuyết mà máy bay trễ. | que;qui;dont;parce que | Nhấn mạnh nguyên nhân: c'est… que.
+~C'est avec lui que je veux travailler. = Tôi muốn làm việc với chính anh ấy.
+`],
+[8,'relief-2','La mise en relief : ce qui, ce que, ce dont, voilà… que','Nhấn mạnh với ce qui, ce que, ce dont, voilà',`
+|| Cấu trúc | Vai trò của "ce…"
+| Ce qui…, c'est… | chủ ngữ của động từ
+| Ce que…, c'est… | tân ngữ trực tiếp
+| Ce dont…, c'est (de)… | động từ đi với de
+| Ce à quoi…, c'est (à)… | động từ đi với à
+> Ce qui m'intéresse, c'est l'astronomie. = Điều tôi quan tâm là thiên văn học.
+> Ce que je cherche, c'est un peu de calme. = Thứ tôi tìm là chút yên tĩnh.
+> Ce dont je rêve, c'est d'une maison au bord de la mer. = Điều tôi mơ ước là một căn nhà bên biển.
+# Nhấn mạnh khoảng thời gian
+|| Cấu trúc | Nghĩa
+| Voilà / Ça fait / Il y a trois ans que j'habite ici. | Tôi sống ở đây đã ba năm.
+| Voilà trois ans que j'ai arrêté de fumer. | Tôi bỏ thuốc đã ba năm.
+! Việc còn tiếp diễn thì dùng **présent**: voilà trois ans que j'**étudie** le français.
+! Cách chọn: xem động từ sau ce cần gì. avoir besoin **de** → ce **dont** j'ai besoin.
+! Sau c'est + động từ thì có de: ce que je veux, c'est **de** partir (hoặc c'est partir).
+`,`
+Ce ___ me plaît, c'est sa franchise. = Điều tôi thích là sự thẳng thắn của cô ấy. | qui;que;dont;à quoi | Chủ ngữ của plaît: ce qui.
+Ce ___ je déteste, c'est le bruit. = Thứ tôi ghét là tiếng ồn. | que;qui;dont;à quoi | détester quelque chose: ce que.
+Ce ___ j'ai peur, c'est de l'échec. = Điều tôi sợ là thất bại. | dont;que;qui;à quoi | avoir peur de: ce dont.
+Ce ___ quoi je pense, c'est à notre avenir. = Điều tôi nghĩ tới là tương lai của chúng ta. | à;de;en;pour | penser à: ce à quoi.
+Voilà deux ans que je ___ ici. (travailler) = Tôi làm việc ở đây đã hai năm nay. | travaille;ai travaillé;travaillais;travaillerai | Việc còn tiếp diễn: présent.
+Ça ___ une heure que je t'attends ! = Tôi đợi bạn cả tiếng rồi! | fait;est;a;dure | ça fait + thời gian + que.
+Ce ___ il parle, c'est de son enfance. = Điều anh ấy kể là về tuổi thơ. | dont;qu';qui;à quoi | parler de: ce dont.
+Ce ___ compte, c'est la santé. = Điều quan trọng là sức khoẻ. | qui;que;dont;à quoi | Chủ ngữ của compte: ce qui.
+Ce qu'elle veut, ___ une réponse claire. = Thứ cô ấy muốn là một câu trả lời rõ ràng. | c'est;il est;est-ce;elle est | ce que…, c'est…
+Voilà un mois ___ il a déménagé. = Anh ấy chuyển nhà đã một tháng. | qu';depuis qu';où;dont | voilà + thời gian + que.
+Ce ___ nous avons besoin, c'est de temps. = Thứ chúng tôi cần là thời gian. | dont;que;qui;à quoi | avoir besoin de: ce dont.
+~Ce que je préfère, c'est voyager en train. = Thứ tôi thích nhất là đi du lịch bằng tàu.
+`],
+[9,'passif','La voix passive','Câu bị động với être + participe passé',`
+Câu bị động đưa người hoặc vật **chịu** hành động lên đầu câu. Cấu trúc: **être + participe passé**, và thì nằm ở être.
+|| Thì | Chủ động | Bị động
+| présent | On livre le colis. | Le colis est livré.
+| passé composé | On a livré le colis. | Le colis a été livré.
+| imparfait | On livrait le colis. | Le colis était livré.
+| futur | On livrera le colis. | Le colis sera livré.
+| infinitif | On va livrer le colis. | Le colis va être livré.
+> Ces photos ont été prises par ma sœur. = Những bức ảnh này do chị tôi chụp.
+# Par hay de?
+|| par | de
+| phần lớn động từ chỉ hành động | tình cảm: aimé de, détesté de, respecté de, admiré de
+| | trạng thái, miêu tả: couvert de, rempli de, entouré de, décoré de
+| | connu de, ignoré de, oublié de
+> Le jardin est entouré de murs. = Khu vườn được bao quanh bởi tường.
+! Participe passé hợp với chủ ngữ: les lettres ont été envoy**ées**. Riêng **été** không bao giờ đổi.
+! Không biết hoặc không cần nói ai làm thì bỏ par.
+! Chỉ tân ngữ trực tiếp mới lên làm chủ ngữ: không nói "je suis demandé de…", phải nói on m'a demandé de…
+`,`
+Ce pont a ___ construit en 1900. = Cây cầu này được xây năm 1900. | été;était;étant;être | Passé composé bị động: a été + participe passé.
+Les résultats seront ___ demain. = Kết quả sẽ được công bố ngày mai. | annoncés;annoncé;annoncées;annoncer | résultats là giống đực số nhiều.
+La chanson a été écrite ___ un inconnu. = Bài hát do một người vô danh viết. | par;de;à;pour | Hành động có người thực hiện: par.
+La montagne est couverte ___ neige. = Núi phủ đầy tuyết. | de;par;à;en | Trạng thái: couvert de.
+Ce professeur est respecté ___ tous. = Người thầy này được mọi người kính trọng. | de;à;en;avec | Tình cảm: respecté de tous.
+Les voleurs ___ arrêtés hier soir. = Bọn trộm bị bắt tối qua. | ont été;étaient été;sont;seront | hier soir, việc đã xong: ont été arrêtés.
+Une nouvelle école ___ construite l'an prochain. = Một trường mới sẽ được xây năm tới. | sera;aura;est été;a été | Tương lai bị động: sera + participe passé.
+Cette lettre doit ___ signée aujourd'hui. = Thư này phải được ký hôm nay. | être;avoir;été;est | Sau devoir dùng être nguyên thể.
+La maison a été ___ par mon oncle. (vendre) = Ngôi nhà đã được chú tôi bán. | >vendue | maison là giống cái: vendue.
+Les fenêtres sont ___ chaque matin. (ouvrir) = Cửa sổ được mở mỗi sáng. | >ouvertes | fenêtres giống cái số nhiều: ouvertes.
+~Cette histoire est connue de tous. = Câu chuyện này ai cũng biết.
+`],
+[9,'passif-autres','Autres façons d’exprimer le passif','Bị động với on, se + động từ, se faire, se voir',`
+|| Cách nói | Khi nào dùng | Ví dụ
+| on + chủ động | không rõ ai làm, văn nói | On a volé mon vélo.
+| se + động từ | chủ ngữ là vật, nói chung | Ce plat se mange froid.
+| se faire + infinitif | chủ ngữ là người, thường chuyện không hay hoặc nhờ người làm | Il s'est fait voler son vélo.
+| se laisser + infinitif | để mặc cho xảy ra | Elle s'est laissé convaincre.
+| se voir + infinitif | được / bị (trang trọng) | Il s'est vu refuser l'entrée.
+| s'entendre + infinitif | nghe người ta nói với mình | Elle s'est entendu dire non.
+> Ces billets se vendent en ligne. = Vé này được bán trên mạng.
+> Je me suis fait couper les cheveux. = Tôi đi cắt tóc. (nhờ người cắt)
+> Elle s'est vu proposer un poste à Genève. = Cô ấy được mời một vị trí ở Genève.
+! **fait** trong se faire + infinitif không bao giờ đổi: elle s'est **fait** voler son sac.
+! Trong các câu mang nghĩa bị động ở trên, **vu, laissé, entendu** cũng để nguyên.
+! Se + động từ chia theo vật làm chủ ngữ: les fraises **se vendent**.
+`,`
+Ce mot ne ___ dit plus aujourd'hui. = Ngày nay từ này không còn được dùng nữa. | se;s'est;lui;est | se + động từ, chủ ngữ là vật.
+Les huîtres ___ mangent crues. = Hàu được ăn sống. | se;sont;les;ont | Phản thân mang nghĩa bị động.
+Elle s'est ___ voler son portable dans le métro. = Cô ấy bị trộm điện thoại trong metro. | fait;faite;été;fais | fait + infinitif không đổi.
+___ a réparé l'ascenseur ce matin. = Sáng nay người ta đã sửa thang máy. | On;Se;Ils ont;Il s'est | on thay cho người không xác định.
+Ils se sont ___ refuser leur visa. = Họ bị từ chối visa. | vu;vus;vues;voir | vu để nguyên khi mang nghĩa bị động.
+Je dois me faire ___ une dent. = Tôi phải đi nhổ một cái răng. | arracher;arraché;arrachée;arrache | se faire + infinitif.
+Ce logiciel s'___ facilement. (utiliser) = Phần mềm này dễ dùng. | utilise;utilisent;est utilisé;utiliser | Chủ ngữ số ít: s'utilise.
+Il s'est ___ tromper par une publicité. = Anh ấy để bị quảng cáo lừa. | laissé;laissée;laisse;laisser | se laisser + infinitif: để mặc cho xảy ra.
+Ces fruits se ___ dans le sud. (cultiver) = Loại quả này được trồng ở miền nam. | >cultivent | Chủ ngữ số nhiều: se cultivent.
+Marc s'est fait ___ par son chef. (critiquer) = Marc bị sếp chê. | >critiquer | se faire + infinitif.
+« On a annulé le concert » veut dire : le concert ___ annulé. = Buổi hoà nhạc đã bị huỷ. | a été;a;s'est;est été | on + chủ động tương đương câu bị động a été annulé.
+~Ce musée se visite en deux heures. = Bảo tàng này tham quan mất hai tiếng.
+`],
+[9,'proportion','L’expression de la proportion','La majorité, la plupart, 20 %: chia động từ thế nào',`
+|| Chủ ngữ | Động từ
+| la majorité / la minorité / la moitié **des** + danh từ số nhiều | thường số nhiều; số ít nếu nhấn mạnh cả khối
+| la majorité, la minorité đứng một mình | số ít
+| la plupart (một mình), la plupart des + số nhiều | số nhiều
+| les deux tiers, les trois quarts (mạo từ số nhiều) | số nhiều
+| 20 % des + số nhiều | số nhiều
+| 20 % de + danh từ số ít | thường số ít
+> La plupart des habitants sont contre. = Phần lớn cư dân phản đối.
+> La moitié des places sont réservées. = Một nửa số chỗ đã được đặt.
+> Dix pour cent de la population parle breton. = Mười phần trăm dân số nói tiếng Breton.
+! **la plupart** gần như chỉ đi với danh từ số nhiều, trừ **la plupart du temps**. Với danh từ số ít, nói tự nhiên hơn là **la majeure partie du travail**.
+! **la majorité des** électeurs: nhóm đã xác định. **une majorité de** femmes: chưa xác định, không có mạo từ sau de.
+! Tính từ, participe thường hợp theo danh từ đi sau: la plupart des filles sont **parties**.
+`,`
+La plupart des gens ___ en juillet. = Phần lớn mọi người đi vào tháng bảy. | partent;part;parte;partez | la plupart des + số nhiều: động từ số nhiều.
+La plupart ___ déjà arrivés. = Phần lớn đã đến rồi. | sont;est;a;ont | la plupart đứng một mình vẫn là số nhiều.
+La majorité ___ voté contre. = Đa số đã bỏ phiếu chống. | a;ont;sont;est | la majorité đứng một mình: số ít.
+Les deux tiers du budget ___ dépensés. = Hai phần ba ngân sách đã bị tiêu. | sont;est;a;ont | Phân số có mạo từ số nhiều: động từ số nhiều.
+Les trois ___ des élèves viennent à vélo. = Ba phần tư học sinh đến bằng xe đạp. | quarts;quart;quatrièmes;quatre | ba phần tư: les trois quarts.
+Il y a une majorité ___ femmes dans l'équipe. = Trong nhóm đa số là nữ. | de;des;de les;du | une majorité de, không có mạo từ.
+La plupart ___ temps, je déjeune au bureau. = Phần lớn thời gian tôi ăn trưa ở văn phòng. | du;de;des;le | Cụm cố định: la plupart du temps.
+Trente pour cent des salariés ___ en grève. = Ba mươi phần trăm nhân viên đang đình công. | sont;est;a;soit | Danh từ sau số nhiều: động từ số nhiều.
+La ___ des volontaires sont des étudiants : 50 %. = Một nửa tình nguyện viên là sinh viên: 50%. | moitié;plupart;totalité;minorité | 50 % là la moitié.
+La plupart des filles sont ___. (partir) = Phần lớn các bạn nữ đã đi. | >parties | Hợp với filles: parties.
+La ___ de la classe est présente : personne ne manque. = Cả lớp có mặt: không thiếu ai. | totalité;majorité;moitié;minorité | Toàn bộ: la totalité.
+~La plupart des magasins sont fermés le dimanche. = Phần lớn cửa hàng đóng cửa chủ nhật. | le dimanche la plupart des magasins sont fermés
+`],
+[11,'futur','Futur proche et futur simple','Tương lai gần và tương lai đơn',`
+|| | Futur proche | Futur simple
+| Cách tạo | aller ở présent + infinitif | infinitif + -ai, -as, -a, -ons, -ez, -ont
+| Dùng khi | sắp xảy ra, gần như chắc, thấy dấu hiệu rõ | dự đoán, kế hoạch, ước mơ, lời hứa, phụ thuộc điều kiện
+| Ví dụ | Attention, tu vas tomber ! | Un jour, je vivrai à la mer.
+> Regarde ces nuages, il va pleuvoir. = Nhìn mây kìa, sắp mưa rồi.
+> Dans vingt ans, les voitures rouleront seules. = Hai mươi năm nữa, ô tô sẽ tự chạy.
+> Si tu viens, je serai content. = Nếu bạn đến, tôi sẽ vui.
+# Gốc bất quy tắc
+|| Động từ | Gốc | Động từ | Gốc
+| être | ser- | aller | ir-
+| avoir | aur- | venir | viendr-
+| faire | fer- | voir | verr-
+| pouvoir | pourr- | savoir | saur-
+| devoir | devr- | falloir | il faudra
+| vouloir | voudr- | envoyer | enverr-
+! Động từ -re bỏ e trước khi thêm đuôi: prendre → je prendrai.
+! **si + présent**, vế sau futur simple. Không bao giờ có futur ngay sau si giả thiết.
+`,`
+Attention, le vase ___ tomber ! = Coi chừng, cái bình sắp rơi! | va;ira;aller;est | Dấu hiệu rõ, sắp xảy ra: futur proche.
+En 2050, nous ___ peut-être sur Mars. = Năm 2050, có lẽ chúng ta sẽ sống trên sao Hoả. | vivrons;vivons;allons vivant;vivions | Dự đoán xa: futur simple.
+Si tu travailles bien, tu ___ ton examen. = Nếu học tốt, bạn sẽ đỗ. | réussiras;réussirais;réussissais;réussisses | si + présent, vế sau futur simple.
+S'il ___ beau demain, on ira à la plage. = Nếu mai trời đẹp, mình sẽ đi biển. | fait;fera;ferait;fasse | Sau si không dùng futur.
+Je t'___ un message ce soir. = Tối nay tôi sẽ gửi tin nhắn cho bạn. | enverrai;envoyerai;envoierai;enverrais | envoyer: gốc enverr-.
+Vous ___ faire attention sur cette route. (devoir) = Các bạn sẽ phải cẩn thận trên đường này. | >devrez | devoir: gốc devr- + ez.
+Un jour, je ___ le tour du monde. (faire) = Một ngày nào đó tôi sẽ đi vòng quanh thế giới. | >ferai | faire: gốc fer- + ai.
+Elles ___ leurs amis à Noël. (voir) = Các cô ấy sẽ gặp bạn bè vào Giáng sinh. | >verront | voir: gốc verr- + ont.
+Il ___ partir tôt pour éviter les bouchons. (falloir) = Sẽ phải đi sớm để tránh tắc đường. | faudra;faut;fallait;falloira | falloir: il faudra.
+Chut, le film ___ commencer ! = Suỵt, phim sắp bắt đầu! | va;ira;vas;vont | Sắp xảy ra ngay: futur proche.
+Les robots ___ bientôt cuisiner. (savoir) = Chẳng bao lâu robot sẽ biết nấu ăn. | sauront;savront;savent été;sauraient | savoir: gốc saur- + ont.
+~Demain nous prendrons le premier train. = Ngày mai chúng tôi sẽ đi chuyến tàu đầu tiên. | nous prendrons le premier train demain
+`],
+[11,'futur-ant','Le futur antérieur','Tương lai hoàn thành',`
+Dùng cho việc sẽ **đã xong** trước một thời điểm hoặc một việc khác trong tương lai. Cách tạo: **avoir / être ở futur simple + participe passé**.
+|| finir | partir
+| j'aurai fini | je serai parti(e)
+| tu auras fini | tu seras parti(e)
+| il / elle aura fini | il sera parti / elle sera partie
+| nous aurons fini | nous serons parti(e)s
+| vous aurez fini | vous serez parti(e)(s)
+| ils / elles auront fini | ils seront partis / elles seront parties
+> Quand tu rentreras, j'aurai préparé le dîner. = Khi bạn về, tôi đã nấu xong bữa tối.
+> D'ici vendredi, elle sera revenue. = Từ giờ đến thứ sáu, cô ấy sẽ về rồi.
+# So sánh ba thì
+|| Thì | Ý chính
+| futur proche | sắp xảy ra
+| futur simple | sẽ xảy ra
+| futur antérieur | sẽ xong trước việc kia
+! Hay đi với **quand, dès que, aussitôt que, une fois que, d'ici** + mốc thời gian.
+! Còn dùng để đoán chuyện đã qua: il n'est pas là, il **aura raté** son bus (chắc là lỡ xe).
+`,`
+Quand vous arriverez, nous ___ mangé. = Khi các bạn đến, chúng tôi đã ăn xong. | aurons;serons;avons;aurions | Xong trước: avoir ở futur simple.
+Dès que tu ___ fini, appelle-moi. = Xong là gọi tôi ngay nhé. | auras;seras;aurais;aies | dès que + futur antérieur.
+Demain à midi, elles ___ déjà parties. = Trưa mai các cô ấy đã đi rồi. | seront;auront;sont;seraient | partir dùng être.
+Dans dix ans, on ___ trouvé un vaccin. = Mười năm nữa, người ta sẽ tìm ra vắc-xin. | aura;sera;aurait;ait | trouver dùng avoir.
+Une fois que j'aurai lu ce livre, je te le ___. = Đọc xong sách này, tôi sẽ cho bạn mượn. | prêterai;aurai prêté;prêtais;prêterais | Việc xảy ra sau: futur simple.
+Il n'est pas venu ? Il ___ oublié ! = Anh ấy không đến à? Chắc là quên rồi! | aura;sera;aurait été;ait | Phỏng đoán về quá khứ: futur antérieur.
+D'ici lundi, nous serons ___ de vacances. (rentrer) = Từ giờ đến thứ hai, chúng tôi sẽ đi nghỉ về rồi. (nous là hai anh em trai) | rentrés;rentré;rentrées;rentrer | Hợp với nous, giống đực số nhiều.
+Tu sortiras quand tu te ___ lavé les mains. = Con được ra ngoài khi đã rửa tay. | seras;auras;es;serais | Động từ phản thân dùng être.
+Quand le bébé aura ___, on partira. (dormir) = Khi em bé ngủ xong, mình sẽ đi. | >dormi | Participe passé của dormir là dormi.
+Quand elle aura ___ sa voiture, elle achètera un vélo. (vendre) = Khi bán xe xong, cô ấy sẽ mua xe đạp. | >vendu | Participe passé của vendre là vendu.
+Quelle action est finie en premier ? « Quand tu arriveras, j'aurai rangé. » → ___ = Việc nào xong trước? | ranger;arriver;les deux ensemble;aucune | Futur antérieur là việc xong trước.
+~Quand tu arriveras, j'aurai fini mon travail. = Khi bạn đến, tôi đã làm xong việc. | j'aurai fini mon travail quand tu arriveras
+`]
+];
+const fq=s=>s.replace(/'/g,'’');
+const GRAM=GRAM_SRC.map(([u,id,fr,vi,th,ex])=>{const les={u,id,fr:fq(fr),vi:fq(vi),th:fq(th).trim().split('\n')};
+  les.ex=fq(ex).trim().split('\n').map(l=>{const o=l[0]==='~',i=l.indexOf(' = '),q=l.slice(o?1:0,i),[tr,a='',why='']=l.slice(i+3).split(' | ');
+    if(o)return{k:'order',les,q,vi:tr,full:q,alts:[q,...(a?[a]:[])],why};
+    const typed=a[0]==='>',ans=(typed?a.slice(1):a).split(';');
+    return{k:typed?'type':'pick',les,q,vi:tr,ans:ans[0],opts:typed?null:ans,why,full:gFill(q,ans[0])}});
+  return les});
+const GPASS=80, GUNITS=[...new Set(GRAM.map(l=>l.u))];
+function gFill(q,a){return q.replace(/ \([^)]*\)/g,'').replace(/___/g,a).replace(/’ /g,'’').replace(/ -y/g,'-y')}
+const gBest=l=>(store.gram||{})[l.id]||0;
+const gDone=l=>gBest(l)>=GPASS;
+const gUnitOf=t=>+(TOPICS[+t].name.match(/\d+/)||[0])[0];
+// Unité 10 and 12 have no grammar: keep the unit already open
+const gSetUnit=t=>{const u=gUnitOf(t);if(GUNITS.includes(u))state.gu=u};
+const gMd=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
+function gTheory(L){let h='',tb='';const flush=()=>{if(tb){h+=`<div class="gtw"><table class="gt">${tb}</table></div>`;tb=''}};
+  for(const l of L){
+    if(l[0]==='|'){const head=l.startsWith('||'),c=l.slice(head?2:1).split('|').map(x=>gMd(x.trim()));if(head)flush();
+      tb+=`<tr>${c.map(x=>head?`<th scope="col">${x}</th>`:`<td>${x}</td>`).join('')}</tr>`;continue}
+    flush();
+    if(l.startsWith('# '))h+=`<h3>${gMd(l.slice(2))}</h3>`;
+    else if(l.startsWith('> ')){const [f,v]=l.slice(2).split(' = ');h+=`<div class="gex"><div><b lang="fr">${esc(f)}</b><span>${esc(v)}</span></div>${spk(f)}</div>`}
+    else if(l.startsWith('! '))h+=`<p class="gnote">${gMd(l.slice(2))}</p>`;
+    else h+=`<p>${gMd(l)}</p>`}
+  flush();return h}
+function gTop(){const y=stage.getBoundingClientRect().top;if(y<0||y>innerHeight*.5)stage.scrollIntoView({block:'start'})}
+function gGo(g){G=Object.assign({mode:'grammar'},g);grammar();gTop()}
+function grammar(){
+  if(G.mode!=='grammar')G={mode:'grammar',view:'home'};
+  ({home:gHome,lesson:gLesson,ex:gExercise,end:gEnd})[G.view]()}
+function gHome(){
+  if(state.gu==null){const l=GRAM.find(l=>!gDone(l));state.gu=l?l.u:0}
+  const u=state.gu,L=GRAM.filter(l=>l.u===u),n=GRAM.filter(gDone).length;
+  stage.innerHTML=`<div class="top"><div><h2>Ngữ pháp B2</h2><p class="hint">Đọc bài học ngắn rồi luyện tập. Đúng từ ${GPASS}% là vững bài.</p></div><div class="score">${n} / ${GRAM.length} bài vững</div></div>
+  <div class="bar"><i style="width:${n/GRAM.length*100}%"></i></div>
+  <div class="dir" id="gun">${GUNITS.map(k=>{const all=GRAM.filter(l=>l.u===k).every(gDone);return `<button class="chip" data-gu="${k}" aria-pressed="${k===u}">Unité ${k}${all?' ✓':''}</button>`}).join('')}</div>
+  <div class="gl">${L.map(l=>`<button class="gc ${gDone(l)?'ok':''}" data-gl="${l.id}"><b lang="fr">${esc(l.fr)}</b><span>${esc(l.vi)}</span><small>${gDone(l)?`✓ Đã vững · ${gBest(l)}%`:gBest(l)?`Cao nhất ${gBest(l)}%`:'Chưa luyện'}</small></button>`).join('')}</div>
+  <div class="row"><button class="btn" id="gmu">Luyện tổng hợp Unité ${u}</button><button class="btn ghost" id="gma">Luyện tổng hợp cả sách</button></div>`;
+  $('#gun').onclick=e=>{const b=e.target.closest('[data-gu]');if(b){state.gu=+b.dataset.gu;gHome()}};
+  stage.querySelectorAll('[data-gl]').forEach(b=>b.onclick=()=>gGo({view:'lesson',les:GRAM.find(l=>l.id===b.dataset.gl)}));
+  $('#gmu').onclick=()=>gStart(null,L.flatMap(l=>l.ex),`Tổng hợp Unité ${u}`);
+  $('#gma').onclick=()=>gStart(null,GRAM.flatMap(l=>l.ex),'Tổng hợp cả sách')}
+function gLesson(){const l=G.les;
+  stage.innerHTML=`<button class="chip" id="gback">← Danh sách bài</button><p class="hint gk">Unité ${l.u}</p><h2 lang="fr">${esc(l.fr)}</h2><p class="hint">${esc(l.vi)}</p>
+  <div class="gth">${gTheory(l.th)}</div>
+  <div class="row"><button class="btn red" id="gs">Luyện tập ${Math.min(10,l.ex.length)} câu →</button></div>`;
+  $('#gback').onclick=()=>gGo({view:'home'});$('#gs').onclick=()=>gStart(l,l.ex)}
+function gStart(les,ex,title){gGo({view:'ex',les,src:ex,title:title||les.vi,qs:shuf(ex).slice(0,les?10:15),i:0,score:0,hist:[],q:null})}
+const gWords=s=>s.replace(/[,.!?;:]/g,' ').split(/\s+/).filter(Boolean);
+const gKey=s=>gWords(s).join(' ').toLowerCase();
+const gTidy=s=>s.toLowerCase().replace(/['‘`]/g,'’').replace(/\s+/g,' ').trim();
+function gExercise(){
+  const c=G.qs[G.i];if(!c){G.view='end';if(G.les){const p=Math.round(G.score/G.qs.length*100);G.up=p>=GPASS&&!gDone(G.les);if(p>gBest(G.les)){store.gram=Object.assign({},store.gram,{[G.les.id]:p});save()}}gEnd();gTop();return}
+  G.lock=false;
+  const kind={pick:'Chọn đáp án đúng',type:'Gõ từ còn thiếu, nhớ gõ đủ dấu',order:'Chạm các từ theo đúng thứ tự để thành câu'}[c.k];
+  const qh=c.k==='order'?'':`<div class="cs" lang="fr">${esc(c.q).replace(/\(([^)]*)\)/g,'<span class="gv2">($1)</span>').replace(/___/g,'<span class="gap">?</span>')}</div>`;
+  let body='';
+  if(c.k==='pick'){G.o=shuf(c.opts);body=`<div class="opts">${G.o.map(o=>`<button class="opt" lang="fr">${esc(o)}</button>`).join('')}</div>`}
+  else if(c.k==='type')body=`<form id="tf" class="tin"><input id="ti" lang="fr" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Gõ câu trả lời…" aria-label="Từ còn thiếu"><button class="btn">Kiểm tra</button></form><div class="acc">${'é è ê à â ç ô î ù û ’'.split(' ').map(a=>`<button type="button" data-a="${a}">${a}</button>`).join('')}</div>`;
+  else{const w=gWords(c.full).map((t,i)=>i?t:t[0].toLowerCase()+t.slice(1));let s;do s=shuf(w);while(w.length>2&&s.join()===w.join());G.w=s;G.pickd=[];
+    body=`<div class="tbox gzone" id="gz" aria-label="Câu của bạn"></div><div class="bank" id="gb"></div><div class="row gor"><button class="btn ghost" id="gclr">Xoá hết</button><button class="btn" id="gchk">Kiểm tra</button></div>`}
+  stage.innerHTML=`<div class="top"><div><h2>${esc(G.title)}</h2><p class="hint">${kind}</p></div><div class="score">Câu ${G.i+1}/${G.qs.length} · Điểm: ${G.score}</div></div>
+  <div class="bar"><i style="width:${G.i/G.qs.length*100}%"></i></div>
+  ${G.les?'':`<p class="hint">Unité ${c.les.u} · ${esc(c.les.vi)}</p>`}${qh}<p class="gvi">${esc(c.vi)}</p>${body}<div id="gfb"></div>
+  <div class="row gq"><button class="chip" id="gquit">${G.les?'← Xem lại bài học':'← Danh sách bài'}</button></div>`;
+  $('#gquit').onclick=()=>gGo(G.les?{view:'lesson',les:G.les}:{view:'home'});
+  if(c.k==='pick')stage.querySelectorAll('.opt').forEach((b,i)=>b.onclick=()=>gPick(i));
+  if(c.k==='type'){const inp=$('#ti');if(matchMedia('(hover:hover)').matches)inp.focus({preventScroll:true});
+    stage.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{if(inp.disabled)return;inp.setRangeText(b.dataset.a,inp.selectionStart,inp.selectionEnd,'end');inp.focus()});
+    $('#tf').onsubmit=e=>{e.preventDefault();const v=gTidy(inp.value);if(!v||G.lock)return;
+      const a=gTidy(c.ans),near=v!==a&&norm(v)===norm(a),ok=v===a||(near&&!(/é(e|s|es)?$/.test(a)&&!/é(e|s|es)?$/.test(v)));
+      inp.disabled=true;gAnswer(ok,inp.value,ok&&near?`Nhớ viết đủ dấu: <b lang="fr">${esc(c.ans)}</b>. `:'')}}
+  if(c.k==='order'){
+    const end=(c.full.match(/ ?[.!?]$/)||[''])[0];
+    const draw=()=>{$('#gz').innerHTML=G.pickd.map((k,i)=>`<button class="bw" lang="fr" data-r="${i}">${esc(G.w[k])}</button>`).join('')+`<span class="gend">${end||''}</span>`;
+      $('#gb').innerHTML=G.w.map((t,k)=>`<button class="bw" lang="fr" data-k="${k}" ${G.pickd.includes(k)?'disabled':''}>${esc(t)}</button>`).join('');$('#gchk').disabled=G.pickd.length<G.w.length};
+    draw();
+    $('#gb').onclick=e=>{const b=e.target.closest('[data-k]');if(b&&!G.lock&&!b.disabled){G.pickd.push(+b.dataset.k);draw()}};
+    $('#gz').onclick=e=>{const b=e.target.closest('[data-r]');if(b&&!G.lock){G.pickd.splice(+b.dataset.r,1);draw()}};
+    $('#gclr').onclick=()=>{if(!G.lock){G.pickd=[];draw()}};
+    $('#gchk').onclick=()=>{if(G.lock)return;const s=G.pickd.map(k=>G.w[k]).join(' ');$('.gor').remove();gAnswer(c.alts.some(a=>gKey(a)===gKey(s)),s,'')}}
+}
+function gPick(i){const c=G.qs[G.i],bs=stage.querySelectorAll('.opt');if(G.lock||!bs[i])return;const ok=G.o[i]===c.ans;
+  bs[G.o.indexOf(c.ans)].classList.add('good');if(!ok)bs[i].classList.add('bad');bs.forEach(b=>b.disabled=true);gAnswer(ok,G.o[i],'')}
+function gAnswer(ok,a,extra){
+  const c=G.qs[G.i];G.lock=true;if(ok)G.score++;G.hist.push({ok,c,a});beep(ok?'good':'bad');say(c.full);
+  const g=stage.querySelector('.gap');if(g)g.textContent=c.ans;
+  $('#gfb').innerHTML=`<div class="fb ${ok?'good':'bad'}">${ok?'Đúng rồi!':'Chưa đúng.'} ${extra}${esc(c.why)}<div class="gfull"><b lang="fr">${esc(c.full)}</b> ${spk(c.full)}</div></div><div class="row"><button class="btn" id="gnext">${G.i===G.qs.length-1?'Xem kết quả →':'Câu tiếp →'}</button></div>`;
+  if(ok&&c.k!=='pick'&&!matchMedia('(prefers-reduced-motion: reduce)').matches)burst($('#gfb'),'Đúng!');
+  const n=$('#gnext');n.onclick=()=>{G.i++;gExercise();gTop()};n.focus({preventScroll:true});
+  if(n.getBoundingClientRect().bottom>innerHeight)n.scrollIntoView({block:'end',behavior:'smooth'})}
+function gEnd(){
+  const n=G.qs.length,p=Math.round(G.score/n*100),bad=G.hist.filter(h=>!h.ok),nx=G.les&&GRAM[GRAM.indexOf(G.les)+1];
+  if(G.up){G.up=false;toast(`Đã vững bài “${G.les.vi}”!`)}
+  stage.innerHTML=`<div class="end"><h2>${esc(G.title)}</h2><div class="big">${G.score}/${n}</div><p class="hint">${p===100?'Tuyệt vời, không sai câu nào.':p>=GPASS?'Tốt lắm! Xem lại vài câu sai bên dưới nhé.':G.les?`Cần ${GPASS}% để vững bài. Đọc lại bài học rồi thử lần nữa nhé.`:'Xem lại các câu sai bên dưới nhé.'}</p>
+  <div class="row"><button class="btn red" id="gag">Luyện lượt mới</button>${bad.length?`<button class="btn ghost" id="gbad">Làm lại ${bad.length} câu sai</button>`:''}${G.les?'<button class="btn ghost" id="gth">Xem lại bài học</button>':''}${nx?'<button class="btn ghost" id="gnx">Bài tiếp theo →</button>':''}<button class="btn ghost" id="ghm">Danh sách bài</button></div>
+  ${bad.length?`<div class="rev"><h3>${bad.length} câu sai</h3>${bad.map(({c,a})=>`<div class="rv"><div class="rvq" lang="fr">${esc(c.full)} ${spk(c.full)}</div><div class="rva"><span class="no">✗ Bạn trả lời: ${esc(a)}</span>${c.ans?`<span class="yes">✓ Đáp án: ${esc(c.ans)}</span>`:''}</div><div class="rvx">${esc(c.vi)}${c.why?' · '+esc(c.why):''}</div></div>`).join('')}</div>`:''}</div>`;
+  const {les,src,title}=G;
+  $('#gag').onclick=()=>gStart(les,src,title);$('#ghm').onclick=()=>gGo({view:'home'});
+  if($('#gbad'))$('#gbad').onclick=()=>gStart(null,bad.map(h=>h.c),'Làm lại câu sai');
+  if($('#gth'))$('#gth').onclick=()=>gGo({view:'lesson',les});
+  if($('#gnx'))$('#gnx').onclick=()=>{state.gu=nx.u;gGo({view:'lesson',les:nx})}}
+
 /* ---------- wiring ---------- */
 stage.addEventListener('click',e=>{const s=e.target.closest('[data-say]');if(s){e.stopPropagation();say(s.dataset.say,s.dataset.lang||'fr')}},true);
 tabs.onclick=e=>{const b=e.target.closest('[data-mode]');if(!b)return;state.mode=b.dataset.mode;G={};render()};
@@ -2752,6 +4116,7 @@ addEventListener('keydown',e=>{
   if(e.target.tagName==='INPUT'||e.target.tagName==='SELECT'||e.target.closest?.('.cp'))return;
   if(state.mode==='flash'){if(e.key===' '){e.preventDefault();$('#fc')?.classList.toggle('flip')}else if(e.key==='ArrowRight')$('#yes')?.click();else if(e.key==='ArrowLeft')$('#no')?.click()}
   if(state.mode==='climb'&&/^[1-4]$/.test(e.key))climbAnswer(+e.key-1);
+  if(state.mode==='grammar'&&G.view==='ex'&&/^[1-4]$/.test(e.key))gPick(+e.key-1);
   if(state.mode==='gender'){if(e.key==='ArrowLeft')answerG('m');else if(e.key==='ArrowRight')answerG('f')}
 });
 
