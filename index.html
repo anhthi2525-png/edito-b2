@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Chuyến bay Édito B2</title>
-<meta name="claude:search" content="Trang ôn từ vựng tiếng Pháp B2 theo giáo trình Édito B2, thiết kế như một chuyến bay vũ trụ: 24 chủ đề của 12 bài là 24 hành tinh từ Trái Đất tới tâm Ngân Hà. Người học chọn hành tinh rồi chơi thẻ ghi nhớ, trắc nghiệm, ghép cặp, gõ từ, đoán le/la, điền vào câu, hội thoại và luyện nói; thuộc 80% một hành tinh thì cắm cờ. Nền trời đêm, French vocabulary flashcards and games.">
+<meta name="claude:search" content="Trang ôn từ vựng tiếng Pháp B2 theo giáo trình Édito B2, thiết kế như một chuyến bay vũ trụ: 24 chủ đề của 12 bài là 24 hành tinh từ Trái Đất tới tâm Ngân Hà. Người học chọn hành tinh rồi chơi thẻ ghi nhớ, trắc nghiệm, ghép cặp, gõ từ, đoán le/la, điền vào câu, hội thoại và luyện nói; thuộc 80% một hành tinh thì cắm cờ. Nền trời đêm, French vocabulary flashcards and games. Giao diện tự đổi theo ngày: Tết từ tháng 1 đến rằm tháng Giêng, rồi xuân, hạ, thu, đông.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -318,11 +318,55 @@ span.wt.wt-x{background:#ffdce4;color:#94254b}
 </style>
 </head>
 <body>
+<script>
+/* ---------- theme by date: Tết from 1 January to the 15th lunar day, then the four seasons ---------- */
+const SEASON={pick:'auto',
+ // first day of the lunar year in Vietnam (month-day)
+ TET:{2026:'2-17',2027:'2-6',2028:'1-26',2029:'2-13',2030:'2-2',2031:'1-23',2032:'2-11',2033:'1-31',2034:'2-19',2035:'2-8',2036:'1-28',2037:'2-15',2038:'2-4',2039:'1-24',2040:'2-12',2041:'2-1',2042:'1-22',2043:'2-10',2044:'1-30',2045:'2-17'},
+ tetOf(y){const [m,d]=(this.TET[y]||'2-5').split('-');return new Date(y,m-1,+d)},
+ byDate(n=new Date()){const y=n.getFullYear(),m=n.getMonth()+1,t=this.tetOf(y);
+  if(n<new Date(y,t.getMonth(),t.getDate()+15))return 'tet';
+  return m<=4?'xuan':m<=7?'ha':m<=10?'thu':m===12&&this.noel?'noel':'dong'},
+ get now(){return this.pick==='auto'?this.byDate():this.pick},
+ label(s){if(s!=='tet')return {xuan:'Mùa xuân · Le printemps',ha:'Mùa hạ · L’été',thu:'Mùa thu · L’automne',dong:'Mùa đông · L’hiver',noel:'Giáng sinh · Noël'}[s];
+  const n=new Date(),d0=new Date(n.getFullYear(),n.getMonth(),n.getDate());let y=n.getFullYear(),t=this.tetOf(y);
+  if(d0>=new Date(y,t.getMonth(),t.getDate()+15))t=this.tetOf(++y);
+  const name=['Canh','Tân','Nhâm','Quý','Giáp','Ất','Bính','Đinh','Mậu','Kỷ'][y%10]+' '+['Thân','Dậu','Tuất','Hợi','Tý','Sửu','Dần','Mão','Thìn','Tỵ','Ngọ','Mùi'][y%12],left=Math.round((t-d0)/864e5);
+  return left>0?`Đón Tết ${name} · còn ${left} ngày`:`Chúc mừng năm mới ${name}`}};
+SEASON.noel=false;
+document.documentElement.dataset.season=SEASON.now;
+</script>
+<style>
+/* ---------- seasons ---------- */
+.sline{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+.sline .badge{margin:0;display:inline-flex;align-items:center;min-height:36px;padding:4px 14px;border-radius:999px;font-weight:600;font-size:14px;background:light-dark(#ffffffc4,#ffffff24);border:1px solid light-dark(#fff,#ffffff40)}
+.sline select{min-height:36px;padding:4px 10px;border-radius:999px;font-size:14px;background:var(--card);border-color:transparent;color:var(--ink)}
+.sline select option{background:var(--card);color:var(--ink)}
+@media(pointer:coarse){.sline select{min-height:44px;font-size:16px}}
+[data-season=tet] .sline .badge{background:#c8202f;border-color:#ffd35c;color:#fff3cf}
+#fall{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+#hang{position:absolute;top:0;right:0;width:clamp(120px,25vw,330px);height:auto;pointer-events:none;z-index:1}
+.sway{animation:sway 4s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 0}
+@keyframes sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+.sbob{animation:sbob 4s ease-in-out infinite}@keyframes sbob{50%{transform:translateY(-4px)}}
+header .stats>div{background:color-mix(in srgb,var(--card) 90%,transparent);opacity:1}
+:root{--land1:#59b368;--land2:#6cc27a}
+[data-season=tet]{--land1:#f0b52e;--land2:#ffd05a}
+[data-season=xuan]{--land1:#f08fb2;--land2:#7ecb7a}
+[data-season=ha]{--land1:#35a852;--land2:#e6cf6a}
+[data-season=thu]{--land1:#df7a2c;--land2:#efa53a}
+[data-season=dong]{--land1:#e8f1f7;--land2:#ffffff}
+[data-season=tet] header{background:radial-gradient(60% 70% at 88% 8%,#a8262f 0,transparent 70%),radial-gradient(70% 80% at 10% 60%,#6b3a12 0,transparent 70%),#210816}
+[data-season=xuan] header{background:radial-gradient(60% 70% at 88% 8%,#8a3f70 0,transparent 70%),radial-gradient(70% 80% at 10% 60%,#1f6350 0,transparent 70%),#111233}
+[data-season=ha] header{background:radial-gradient(60% 70% at 88% 8%,#8a6a1c 0,transparent 65%),radial-gradient(75% 85% at 10% 60%,#0c6a8c 0,transparent 72%),#071433}
+[data-season=thu] header{background:radial-gradient(60% 70% at 88% 8%,#9a4c1a 0,transparent 70%),radial-gradient(70% 80% at 10% 60%,#5f2338 0,transparent 70%),#170d22}
+[data-season=dong] header{background:radial-gradient(60% 70% at 88% 8%,#3a4fa6 0,transparent 70%),radial-gradient(75% 80% at 10% 50%,#1c7480 0,transparent 70%),#081430}
+</style>
 <header>
  <canvas id="stars" aria-hidden="true"></canvas>
  <div class="wrap">
   <div class="hrow">
-   <div><h1>Chuyến bay Édito B2</h1>
+   <div><div class="sline"><span class="badge" id="sBadge"></span><select id="sSel" aria-label="Giao diện theo mùa"></select></div><h1>Chuyến bay Édito B2</h1>
    <p>24 chủ đề của 12 bài là 24 hành tinh trên đường từ Trái Đất tới tâm Ngân Hà. Mỗi từ bạn thuộc đẩy tàu bay xa hơn. Thuộc 80% một hành tinh để cắm cờ.</p></div>
    <div class="stats"><div class="alt"><strong id="sAlt">0</strong>/ 26.000 năm ánh sáng</div><div><strong id="sFlags">0/24</strong>hành tinh đã cắm cờ</div><div><strong id="sBest">0</strong>kỷ lục phi hành</div></div>
   </div>
@@ -336,7 +380,7 @@ span.wt.wt-x{background:#ffdce4;color:#94254b}
    <g id="galaxy"></g>
    <g id="earth">
     <circle cx="905" cy="690" r="197" fill="#7fd3ff" opacity=".16"/><circle cx="905" cy="690" r="185" fill="url(#sea)"/>
-    <g clip-path="url(#earthClip)"><path d="M778,560 C800,520 850,512 880,530 C905,545 880,565 900,585 C915,605 880,625 850,615 C820,606 770,600 778,560Z" fill="#59b368"/><path d="M925,512 C960,505 1010,530 1030,575 C1000,600 975,570 950,560 C930,552 905,525 925,512Z" fill="#6cc27a"/>
+    <g clip-path="url(#earthClip)"><path d="M778,560 C800,520 850,512 880,530 C905,545 880,565 900,585 C915,605 880,625 850,615 C820,606 770,600 778,560Z" style="fill:var(--land1)"/><path d="M925,512 C960,505 1010,530 1030,575 C1000,600 975,570 950,560 C930,552 905,525 925,512Z" style="fill:var(--land2)"/>
      <path d="M880,545 C920,535 960,548 1000,540" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".75"/>
      <path d="M905,505 A185,185 0 0 1 905,875 A260,260 0 0 0 1000,530 Z" fill="#081230" opacity=".28"/></g>
     <text x="890" y="572" text-anchor="middle">Trái Đất</text>
@@ -2371,7 +2415,7 @@ function climbMap(){
   const me=pts[G.step],nx=pts[Math.min(STEPS,G.step+1)],pv=pts[Math.max(0,G.step-1)],ang=Math.atan2(nx[1]-pv[1],nx[0]-pv[0])*180/Math.PI+90;
   return `<svg class="cmap" viewBox="0 0 ${W} ${H}" role="img" aria-label="Tàu đã bay ${G.step} trên ${STEPS} chặng">
    ${Array.from({length:W/13|0},(_,i)=>`<circle cx="${(i*137.5)%W}" cy="${(i*61.8)%H}" r="${i%5?.8:1.5}" fill="#fff" opacity="${.35+(i%4)*.15}"/>`).join('')}
-   <circle cx="34" cy="${H+22}" r="66" fill="url(#sea)"/><path d="M4,${H-20}C20,${H-42} 50,${H-34} 58,${H-18}C50,${H-4} 20,${H} 4,${H-20}Z" fill="#59b368"/>
+   <circle cx="34" cy="${H+22}" r="66" fill="url(#sea)"/><path d="M4,${H-20}C20,${H-42} 50,${H-34} 58,${H-18}C50,${H-4} 20,${H} 4,${H-20}Z" style="fill:var(--land1)"/>
    ${planet(ti,W-60,64,32)}
    <polyline points="${pts.map(p=>p.join(',')).join(' ')}" class="cm-path" fill="none"/>
    <polyline points="${pts.slice(0,G.step+1).map(p=>p.join(',')).join(' ')}" class="cm-done" fill="none"/>
@@ -2767,6 +2811,63 @@ addEventListener('keydown',e=>{
  const starRO=new ResizeObserver(size);starRO.observe(hd);size();
  if(!still)raf=requestAnimationFrame(loop);
  document.addEventListener('visibilitychange',()=>{cancelAnimationFrame(raf);if(!document.hidden&&!still)raf=requestAnimationFrame(loop)});}
+
+$('#galaxy').insertAdjacentHTML('afterend','<g id="sdeco" pointer-events="none"></g>');
+function seasonScene(s){
+ const at=[[70,40],[215,30],[360,62],[500,36],[640,62],[40,250],[215,235],[470,215],[700,205],[930,300],[60,440],[260,395],[480,400],[690,410],[640,570],[270,585],[60,580],[555,215],[395,215],[130,390],[590,395]].filter(([x,y])=>CAMPS.every(c=>Math.hypot(c.x-x,c.y-y)>52));
+ const put=f=>at.map(([x,y],i)=>`<g class="sbob" style="animation-delay:-${i*.6}s">${f(x,y,i)}</g>`).join('');
+ const flake=(x,y,q)=>`<g transform="translate(${x},${y})" stroke="#cfeaff" stroke-width="2" stroke-linecap="round" opacity=".8">${[0,60,120,180,240,300].map(a=>`<path transform="rotate(${a})" d="M0,0V${-q}M0,${-q*.6}l${q*.28},${-q*.25}M0,${-q*.6}l${-q*.28},${-q*.25}" fill="none"/>`).join('')}</g>`;
+ $('#sdeco').innerHTML=({
+  tet:()=>put((x,y,i)=>i%3===2?blossom(x,y,13,'#ffc928'):lantern(x,y,.62+i%2*.18)),
+  xuan:()=>put((x,y,i)=>blossom(x,y,11+i%3*4,['#f9a9c6','#fdd3e1','#ffffff'][i%3],i%2?'#d6457a':'#ffc928')),
+  ha:()=>`<g transform="translate(80,60)"><g class="sbob"><circle r="64" fill="#ffcf4a" opacity=".16"/>${Array.from({length:12},(_,i)=>`<path transform="rotate(${i*30})" d="M-5,-44L0,-60L5,-44z" fill="#ffb52e"/>`).join('')}<circle r="38" fill="#ffd23f"/><circle cx="-10" cy="-10" r="14" fill="#fff" opacity=".3"/></g></g>`+put((x,y,i)=>i<2?'':`<path d="M${x+44},${y-26}L${x},${y}" stroke="#ffe9a0" stroke-width="3" stroke-linecap="round" opacity=".45"/><circle cx="${x}" cy="${y}" r="4" fill="#fff2b8"/>`),
+  thu:()=>`<g transform="translate(90,56)"><circle r="62" fill="#ffc46b" opacity=".16"/><circle r="44" fill="#ffd48a"/><circle cx="-14" cy="-10" r="8" fill="#eeb866"/><circle cx="14" cy="10" r="11" fill="#eeb866"/><circle cx="10" cy="-20" r="5" fill="#eeb866"/></g>`+put((x,y,i)=>i<2?'':leafS(x-13,y,1,i*53,['#e2662c','#f0a030','#d4482f'][i%3])),
+  dong:()=>`<g fill="none" stroke-linecap="round" class="sbob"><path d="M-60,70 C120,-30 260,120 440,30 S700,-10 820,50" stroke="#5fe0c0" stroke-width="34" opacity=".16"/><path d="M-60,110 C140,10 280,150 460,66 S700,30 800,90" stroke="#8fb4ff" stroke-width="24" opacity=".15"/></g>`+put((x,y,i)=>flake(x,y,11+i%3*4))}[s])();
+}
+
+/* ---------- seasons: shared drawings, falling petals / leaves / snow, picker ---------- */
+const blossom=(x,y,r,c,c2='#e8752a')=>`<g transform="translate(${x},${y}) rotate(${(x*7+y*3)%72|0})">${[0,72,144,216,288].map(a=>`<circle cx="0" cy="${-r*.62}" r="${r*.5}" transform="rotate(${a})" fill="${c}"/>`).join('')}<circle r="${r*.3}" fill="${c2}"/></g>`;
+const leafS=(x,y,s,a,c)=>`<path transform="translate(${x},${y}) rotate(${a}) scale(${s})" d="M0,0 C6,-9 18,-9 26,0 C18,9 6,9 0,0z M0,0H22" fill="${c}" stroke="#00000022"/>`;
+const lantern=(x,y,s,line=0)=>`<g transform="translate(${x},${y}) scale(${s})"><g class="sway" style="animation-delay:-${(x%5)*.8}s">${line?`<path d="M0,${-line}V-17" stroke="#8a4a1c" stroke-width="1.5"/>`:''}<rect x="-7" y="-18" width="14" height="5" rx="1.5" fill="#ffcf4a"/><ellipse rx="17" ry="14" fill="#d9232e"/><path d="M-8,-12.300 Q-13,0 -8,12.300 M8,-12.300 Q13,0 8,12.300 M0,-14V14" fill="none" stroke="#ff8a5c" stroke-width="1.500" opacity=".8"/><rect x="-7" y="13" width="14" height="5" rx="1.500" fill="#ffcf4a"/><path d="M-4,18V29M0,18V33M4,18V29" stroke="#ffcf4a" stroke-width="2" stroke-linecap="round"/></g></g>`;
+const hangArt=s=>{
+ const pts=[[372,22],[338,40],[318,22],[300,58],[282,40],[262,70],[246,52],[226,84],[204,74],[188,100],[345,72],[330,98],[316,122],[356,108],[284,88],[252,98]];
+ const wood=`<path d="M404,2 C350,34 290,48 180,104 M330,44 C336,76 322,104 312,132 M262,68 C270,84 262,98 250,108 M360,30 C366,66 362,92 354,116" fill="none" stroke="${s==='dong'||s==='noel'?'#6d5a50':'#7a4a2c'}" stroke-width="6" stroke-linecap="round"/>`;
+ const each=f=>pts.map(([x,y],i)=>f(x,y,i)).join('');
+ const art={tet:()=>wood+each((x,y,i)=>leafS(x,y,.45,i*50,'#7fb84f')+blossom(x,y,i%3?14:11,i%4===3?'#ffe27a':'#ffc928'))+lantern(236,150,1.1,62)+lantern(302,196,1.3,62),
+  xuan:()=>wood+each((x,y,i)=>leafS(x+4,y,.4,i*70,'#8fcf7a')+blossom(x,y,i%3?14:11,i%2?'#f9a9c6':'#fdd3e1','#d6457a')),
+  ha:()=>wood+each((x,y,i)=>leafS(x,y,1.05,i*47,i%2?'#2f9b55':'#5cbf62')+leafS(x,y,.95,i*47+120,'#3fae5c')),
+  thu:()=>wood+each((x,y,i)=>leafS(x,y,1,i*47,['#e2662c','#f0a030','#c23b2a'][i%3])+leafS(x,y,.85,i*47+130,['#f0a030','#c23b2a','#e2862c'][i%3])),
+  dong:()=>wood+`<path d="M404,-2 C350,30 290,44 180,100 M330,40 C334,60 330,72 326,86" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>`+each((x,y,i)=>i%2?`<circle cx="${x}" cy="${y+6}" r="4.500" fill="#c8323a"/>`:'')};
+ return (art[s]||art.dong)()};
+{const hd=document.querySelector('header'),still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ hd.insertAdjacentHTML('afterbegin','<svg id="hang" viewBox="150 0 250 240" aria-hidden="true"></svg><canvas id="fall" aria-hidden="true"></canvas>');
+ const cv=$('#fall'),cx=cv.getContext('2d'),T=Math.PI*2;let W=0,H=0,fl=[],raf=0,kind='',fw=[],nextFw=0;
+ const COL={tet:['#ffc928','#ffdd66','#f58fb0'],xuan:['#f9a9c6','#fdd3e1','#f58fb0'],ha:['#fff2a0','#ffe066','#d8ff9a'],thu:['#e2662c','#f0a030','#c23b2a','#d98a2b']};
+ const seed=()=>{const snow=kind==='dong'||kind==='noel',n=Math.round(Math.min(snow?140:kind==='ha'?50:60,W*H/(snow?9000:15000)));
+  fl=Array.from({length:n},(_,i)=>({x:Math.random()*W,y:Math.random()*H,r:snow?Math.random()*2.4+.8:kind==='ha'?Math.random()*2+1.2:kind==='thu'?Math.random()*4+6:Math.random()*3+4,s:Math.random()*.6+.3,w:Math.random()*T,a:Math.random()*T,c:(COL[kind]||['#fff'])[i%(COL[kind]||[1]).length]}))};
+ const size=()=>{const r=Math.min(2,devicePixelRatio||1);W=hd.clientWidth;H=hd.clientHeight;cv.width=W*r;cv.height=H*r;cx.setTransform(r,0,0,r,0,0);seed();if(still)draw(0)};
+ const draw=t=>{cx.clearRect(0,0,W,H);const snow=kind==='dong'||kind==='noel';
+  for(const f of fl){f.w+=.01;f.x+=Math.sin(f.w)*.4;f.y+=kind==='ha'?-f.s*.35:f.s;if(f.y>H+10){f.y=-9;f.x=Math.random()*W}else if(f.y<-10){f.y=H+9;f.x=Math.random()*W}
+   cx.fillStyle=f.c;cx.beginPath();
+   if(snow){cx.globalAlpha=.9;cx.arc(f.x,f.y,f.r,0,T);cx.fill();continue}
+   if(kind==='ha'){cx.globalAlpha=.25+.6*Math.abs(Math.sin(f.w*2+f.a));cx.arc(f.x,f.y,f.r,0,T);cx.fill();cx.globalAlpha*=.25;cx.beginPath();cx.arc(f.x,f.y,f.r*3,0,T);cx.fill();continue}
+   cx.globalAlpha=.9;cx.save();cx.translate(f.x,f.y);cx.rotate(f.a+f.w);cx.scale(1,.35+.65*Math.abs(Math.cos(f.w*1.7)));
+   if(kind==='thu'){cx.moveTo(-f.r,0);cx.quadraticCurveTo(0,-f.r,f.r,0);cx.quadraticCurveTo(0,f.r,-f.r,0)}else cx.ellipse(0,0,f.r,f.r*.62,0,0,T);
+   cx.fill();cx.restore()}
+  if(kind==='tet'&&!still){if(t>nextFw){nextFw=t+2200+Math.random()*1800;fw.push({x:W*(.08+Math.random()*.84),y:H*(.06+Math.random()*.3),t,c:['#ffcf4a','#ff5a4d','#ff8fb3'][Math.random()*3|0],n:18,R:46+Math.random()*34})}
+   fw=fw.filter(b=>t-b.t<1500);
+   for(const b of fw){const k=(t-b.t)/1500,e=1-(1-k)**3;cx.strokeStyle=b.c;cx.lineWidth=2;cx.lineCap='round';cx.globalAlpha=1-k;cx.beginPath();
+    for(let i=0;i<b.n;i++){const a=i/b.n*T,q=b.R*e*(i%2?1:.7),p=q*.72,g=k*k*26;cx.moveTo(b.x+Math.cos(a)*p,b.y+Math.sin(a)*p+g);cx.lineTo(b.x+Math.cos(a)*q,b.y+Math.sin(a)*q+g)}cx.stroke()}}
+  cx.globalAlpha=1};
+ const loop=t=>{draw(t);raf=requestAnimationFrame(loop)};
+ const paint=()=>{const s=SEASON.now;kind=s;fw=[];document.documentElement.dataset.season=s;$('#sBadge').textContent=SEASON.label(s);$('#hang').innerHTML=hangArt(s);seasonScene(s);drawMap();size()};
+ const sel=$('#sSel');sel.innerHTML=`<option value="auto">Tự đổi theo ngày</option>`+[['tet','Tết'],['xuan','Mùa xuân'],['ha','Mùa hạ'],['thu','Mùa thu'],['dong','Mùa đông'],...(SEASON.noel?[['noel','Giáng sinh']]:[])].map(([v,n])=>`<option value="${v}">Xem thử: ${n}</option>`).join('');
+ sel.onchange=()=>{SEASON.pick=sel.value;paint()};
+ paint();const fallRO=new ResizeObserver(size);fallRO.observe(hd);
+ if(!still)raf=requestAnimationFrame(loop);
+ // a page left open overnight picks up the new date when it is looked at again
+ document.addEventListener('visibilitychange',()=>{cancelAnimationFrame(raf);if(document.hidden)return;if(SEASON.pick==='auto')paint();if(!still)raf=requestAnimationFrame(loop)});}
+
 
 /* ---------- real photos from Wikipedia / Wikimedia Commons (loaded in the browser) ---------- */
 let photosOff=false,imgCache={};try{imgCache=JSON.parse(localStorage.getItem('editoB2Img')||'{}')}catch(e){}
