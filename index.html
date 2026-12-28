@@ -2041,6 +2041,9 @@ const fmt=n=>n.toLocaleString('vi-VN');
 let store={known:{},best:0};
 try{store=Object.assign(store,JSON.parse(localStorage.getItem('editoB2')||'{}'))}catch(e){}
 const save=()=>{try{localStorage.setItem('editoB2',JSON.stringify(store))}catch(e){}};
+// one voice choice for the A2, B1 and B2 pages: the last one picked on any page, or else the one saved on A2
+try{const v=JSON.parse(localStorage.getItem('editoVoice')||localStorage.getItem('editoA2')||'null');if(v){store.voice=v.voice||{};store.vg=v.vg||'auto'}}catch(e){}
+const saveVoice=()=>{save();try{localStorage.setItem('editoVoice',JSON.stringify({voice:store.voice||{},vg:store.vg||'auto'}))}catch(e){}};
 
 const LANGS={fr:{tag:'fr-FR',name:'tiếng Pháp'},vi:{tag:'vi-VN',name:'tiếng Việt'}};
 let voices=[];const warned={};
@@ -2346,8 +2349,13 @@ function cloze(){
 const STEPS=12, HEARTS=3, QTIME=15;
 let AC=null;
 function beep(kind){if(store.mute)return;try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();const t=AC.currentTime;
-  const notes=kind==='good'?[660,880]:kind==='win'?[523,659,784,1046]:[220,160];
-  notes.forEach((f,i)=>{const o=AC.createOscillator(),g=AC.createGain();o.type=kind==='bad'?'sawtooth':'triangle';o.frequency.value=f;
+  if(kind==='bad'){ // soft "uh-oh": two rounded notes sliding down
+    [[520,470,0,.16],[390,290,.19,.34]].forEach(([from,to,at,len])=>{const o=AC.createOscillator(),g=AC.createGain(),s=t+at;o.type='sine';
+      o.frequency.setValueAtTime(from,s);o.frequency.exponentialRampToValueAtTime(to,s+len);
+      g.gain.setValueAtTime(.0001,s);g.gain.exponentialRampToValueAtTime(.26,s+.025);g.gain.exponentialRampToValueAtTime(.0001,s+len);
+      o.connect(g).connect(AC.destination);o.start(s);o.stop(s+len+.03)});return}
+  const notes=kind==='win'?[523,659,784,1046]:[660,880];
+  notes.forEach((f,i)=>{const o=AC.createOscillator(),g=AC.createGain();o.type='triangle';o.frequency.value=f;
     g.gain.setValueAtTime(.0001,t+i*.11);g.gain.exponentialRampToValueAtTime(.18,t+i*.11+.02);g.gain.exponentialRampToValueAtTime(.0001,t+i*.11+.22);
     o.connect(g).connect(AC.destination);o.start(t+i*.11);o.stop(t+i*.11+.25)})}catch(e){}}
 function makeQ(){
@@ -2744,8 +2752,8 @@ stage.addEventListener('click',e=>{const s=e.target.closest('[data-say]');if(s){
 tabs.onclick=e=>{const b=e.target.closest('[data-mode]');if(!b)return;state.mode=b.dataset.mode;G={};render()};
 sel.onchange=()=>pickCamp(sel.value);
 [['fr','#vFr','#tFr','Bonjour ! Prêt pour le décollage ?'],['vi','#vVi','#tVi','Xin chào, chúc bạn học tiếng Pháp thật vui.']].forEach(([l,s_,t,demo])=>{
-  $(s_).onchange=()=>{store.voice=Object.assign({},store.voice,{[l]:$(s_).value});store.vg='auto';save();voiceUI();say(demo,l)};$(t).onclick=()=>say(demo,l)});
-$('#vGen').onchange=()=>{store.vg=$('#vGen').value;save();voiceUI();say('Bonjour ! Prêt pour le décollage ?','fr')};
+  $(s_).onchange=()=>{store.voice=Object.assign({},store.voice,{[l]:$(s_).value});store.vg='auto';saveVoice();voiceUI();say(demo,l)};$(t).onclick=()=>say(demo,l)});
+$('#vGen').onchange=()=>{store.vg=$('#vGen').value;saveVoice();voiceUI();say('Bonjour ! Prêt pour le décollage ?','fr')};
 voiceUI();
 $('#restart').onclick=()=>{G={};render()};
 addEventListener('keydown',e=>{
